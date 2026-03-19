@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MSME Atlas — India's MSME Economy, Visualized</title>
+<meta name="description" content="An open-source interactive map of India's 3.5 Crore+ registered MSMEs across 787 districts. Explore by state, district, and enterprise type.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-primary: #0a0a0f;
+    --bg-secondary: #12121a;
+    --bg-tertiary: #1a1a26;
+    --bg-card: #16161f;
+    --text-primary: #e8e6e1;
+    --text-secondary: #9895a0;
+    --text-tertiary: #5c5966;
+    --border: rgba(255,255,255,0.06);
+    --border-hover: rgba(255,255,255,0.12);
+    --accent: #4f8fea;
+    --accent-dim: rgba(79,143,234,0.15);
+    --micro-color: #4f8fea;
+    --small-color: #e6a547;
+    --medium-color: #e25555;
+    --success: #3db87a;
+    --font-sans: 'DM Sans', -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --radius: 10px;
+    --radius-sm: 6px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Loading screen */
+  #loading {
+    position: fixed; inset: 0; z-index: 100;
+    background: var(--bg-primary);
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 16px;
+    transition: opacity 0.5s, visibility 0.5s;
+  }
+  #loading.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+  #loading .spinner {
+    width: 32px; height: 32px;
+    border: 2px solid var(--border);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  #loading p { color: var(--text-secondary); font-size: 13px; letter-spacing: 0.5px; }
+
+  /* Fade-in animation */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .fade-in { animation: fadeUp 0.6s ease-out both; }
+
+  /* Top nav */
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 24px;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-secondary);
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: blur(12px);
+  }
+  .nav-brand {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .nav-logo {
+    width: 30px; height: 30px; border-radius: var(--radius-sm);
+    background: var(--accent-dim);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 600; font-size: 14px; color: var(--accent);
+    border: 1px solid rgba(79,143,234,0.2);
+  }
+  .nav-title {
+    font-size: 16px; font-weight: 500; letter-spacing: -0.3px;
+  }
+  .nav-subtitle {
+    font-size: 11px; color: var(--text-tertiary); letter-spacing: 0.3px;
+  }
+  .nav-links { display: flex; gap: 6px; }
+  .nav-links a {
+    font-size: 12px; color: var(--text-secondary);
+    text-decoration: none;
+    padding: 5px 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    transition: all 0.2s;
+  }
+  .nav-links a:hover {
+    border-color: var(--border-hover);
+    color: var(--text-primary);
+    background: var(--bg-tertiary);
+  }
+
+  /* Stat cards */
+  .stats-row {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid var(--border);
+  }
+  .stat-card {
+    padding: 16px 20px;
+    border-right: 1px solid var(--border);
+    transition: background 0.2s;
+  }
+  .stat-card:last-child { border-right: none; }
+  .stat-card:hover { background: var(--bg-secondary); }
+  .stat-label {
+    font-size: 11px; color: var(--text-tertiary);
+    text-transform: uppercase; letter-spacing: 0.8px;
+    margin-bottom: 6px;
+  }
+  .stat-value {
+    font-size: 26px; font-weight: 500;
+    font-family: var(--font-mono);
+    letter-spacing: -1px;
+    line-height: 1;
+  }
+  .stat-sub {
+    font-size: 11px; color: var(--text-secondary);
+    margin-top: 4px;
+  }
+  .stat-sub.positive { color: var(--success); }
+
+  /* Main layout */
+  .main {
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    min-height: calc(100vh - 140px);
+  }
+
+  /* Map area */
+  .map-area {
+    padding: 20px;
+    position: relative;
+  }
+  .filters {
+    display: flex; gap: 6px; flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+  .filter-btn {
+    font-family: var(--font-sans);
+    font-size: 12px; color: var(--text-secondary);
+    padding: 5px 14px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .filter-btn:hover {
+    border-color: var(--border-hover);
+    color: var(--text-primary);
+  }
+  .filter-btn.active {
+    background: var(--accent-dim);
+    border-color: rgba(79,143,234,0.3);
+    color: var(--accent);
+  }
+
+  #map-container {
+    width: 100%; 
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  #map-container svg {
+    width: 100%;
+    max-height: 65vh;
+  }
+
+  /* Map tooltip */
+  .tooltip {
+    position: fixed;
+    background: var(--bg-card);
+    border: 1px solid var(--border-hover);
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s;
+    z-index: 60;
+    min-width: 180px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  }
+  .tooltip.visible { opacity: 1; }
+  .tooltip-title { font-size: 14px; font-weight: 500; margin-bottom: 6px; }
+  .tooltip-row {
+    display: flex; justify-content: space-between; gap: 16px;
+    font-size: 12px; color: var(--text-secondary);
+    padding: 2px 0;
+  }
+  .tooltip-row span:last-child {
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--text-primary);
+  }
+
+  /* State detail overlay */
+  .state-detail-bar {
+    display: none;
+    align-items: center; gap: 12px;
+    padding: 10px 16px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+  }
+  .state-detail-bar.visible { display: flex; }
+  .state-detail-bar .state-name { font-weight: 500; font-size: 15px; flex: 1; }
+  .state-detail-bar .back-btn {
+    font-family: var(--font-sans);
+    font-size: 12px; color: var(--accent);
+    background: transparent; border: 1px solid rgba(79,143,234,0.25);
+    padding: 4px 12px; border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .state-detail-bar .back-btn:hover {
+    background: var(--accent-dim);
+  }
+
+  /* Sidebar */
+  .sidebar {
+    border-left: 1px solid var(--border);
+    padding: 16px;
+    overflow-y: auto;
+    max-height: calc(100vh - 140px);
+    position: sticky; top: 56px;
+  }
+  .sidebar-title {
+    font-size: 11px; color: var(--text-tertiary);
+    text-transform: uppercase; letter-spacing: 0.8px;
+    margin-bottom: 14px; font-weight: 500;
+  }
+
+  .rank-item {
+    margin-bottom: 10px;
+    cursor: pointer;
+    padding: 6px 8px;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s;
+  }
+  .rank-item:hover { background: var(--bg-tertiary); }
+  .rank-header {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 4px;
+  }
+  .rank-name {
+    font-size: 13px; font-weight: 400;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    max-width: 140px;
+  }
+  .rank-value {
+    font-size: 12px; font-family: var(--font-mono);
+    color: var(--text-secondary);
+  }
+  .rank-bar {
+    height: 3px; background: var(--bg-tertiary);
+    border-radius: 2px; overflow: hidden;
+  }
+  .rank-bar-fill {
+    height: 100%;
+    border-radius: 2px;
+    background: var(--accent);
+    opacity: 0.6;
+    transition: width 0.6s ease-out;
+  }
+
+  /* Breakdown strip */
+  .breakdown {
+    margin-top: 20px; padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+  .breakdown-title {
+    font-size: 11px; color: var(--text-tertiary);
+    text-transform: uppercase; letter-spacing: 0.8px;
+    margin-bottom: 8px;
+  }
+  .breakdown-bar {
+    display: flex; gap: 2px; height: 6px;
+    border-radius: 3px; overflow: hidden;
+  }
+  .breakdown-bar div { border-radius: 3px; }
+  .breakdown-labels {
+    display: flex; justify-content: space-between;
+    margin-top: 6px;
+  }
+  .breakdown-label {
+    font-size: 10px; display: flex; align-items: center; gap: 4px;
+  }
+  .breakdown-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+  }
+
+  /* Footer */
+  .footer {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 12px 24px;
+    border-top: 1px solid var(--border);
+    font-size: 11px; color: var(--text-tertiary);
+  }
+  .footer a { color: var(--accent); text-decoration: none; }
+  .footer a:hover { text-decoration: underline; }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .stats-row { grid-template-columns: repeat(2, 1fr); }
+    .main { grid-template-columns: 1fr; }
+    .sidebar { 
+      max-height: none; position: static;
+      border-left: none; border-top: 1px solid var(--border);
+    }
+    .nav-links { display: none; }
+    .stat-value { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Loading -->
+<div id="loading">
+  <div class="spinner"></div>
+  <p>Loading MSME Atlas</p>
+</div>
+
+<!-- Nav -->
+<nav class="nav">
+  <div class="nav-brand">
+    <div class="nav-logo">M</div>
+    <div>
+      <div class="nav-title">MSME Atlas</div>
+      <div class="nav-subtitle">India's MSME economy, visualized</div>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+    <a href="#about">About</a>
+  </div>
+</nav>
+
+<!-- Stat cards -->
+<div class="stats-row" id="stats-row"></div>
+
+<!-- Main -->
+<div class="main">
+  <div class="map-area">
+    <div class="state-detail-bar" id="state-detail-bar">
+      <span class="state-name" id="detail-state-name"></span>
+      <button class="back-btn" onclick="resetToNational()">Back to India</button>
+    </div>
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="total">All MSMEs</button>
+      <button class="filter-btn" data-filter="micro">Micro</button>
+      <button class="filter-btn" data-filter="small">Small</button>
+      <button class="filter-btn" data-filter="medium">Medium</button>
+    </div>
+    <div id="map-container"></div>
+  </div>
+  <div class="sidebar" id="sidebar"></div>
+</div>
+
+<!-- Tooltip -->
+<div class="tooltip" id="tooltip"></div>
+
+<!-- Footer -->
+<div class="footer">
+  <span>Data: Udyam Registration Portal via data.gov.in | Snapshot 2025</span>
+  <span>Open source under <a href="https://opensource.org/licenses/MIT">MIT License</a></span>
+</div>
+
+<!-- D3 + TopoJSON -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+// ====== MSME DATA (embedded) ======
+let MSME_DATA = null;
+let currentFilter = 'total';
+let currentView = 'national'; // or state name
+let geoData = null;
+
+// Format numbers Indian style (lakhs/crores)
+function fmtIndian(n) {
+  if (n >= 10000000) return (n / 10000000).toFixed(2) + ' Cr';
+  if (n >= 100000) return (n / 100000).toFixed(2) + ' L';
+  if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
+  return n.toLocaleString('en-IN');
+}
+
+function fmtNum(n) {
+  return n.toLocaleString('en-IN');
+}
+
+function pct(part, whole) {
+  return ((part / whole) * 100).toFixed(1) + '%';
+}
+
+// ====== RENDER STATS ======
+function renderStats(data, label) {
+  const total = data.total || 0;
+  const micro = data.micro || 0;
+  const small = data.small || 0;
+  const medium = data.medium || 0;
+  
+  const districtCount = data.districts 
+    ? (typeof data.districts === 'number' ? data.districts : Object.keys(data.districts).length) 
+    : 0;
+
+  document.getElementById('stats-row').innerHTML = `
+    <div class="stat-card fade-in" style="animation-delay:0.05s">
+      <div class="stat-label">Total MSMEs</div>
+      <div class="stat-value">${fmtIndian(total)}</div>
+      <div class="stat-sub">${label}</div>
+    </div>
+    <div class="stat-card fade-in" style="animation-delay:0.1s">
+      <div class="stat-label">Micro</div>
+      <div class="stat-value">${fmtIndian(micro)}</div>
+      <div class="stat-sub">${pct(micro, total)} of total</div>
+    </div>
+    <div class="stat-card fade-in" style="animation-delay:0.15s">
+      <div class="stat-label">Small</div>
+      <div class="stat-value">${fmtIndian(small)}</div>
+      <div class="stat-sub">${pct(small, total)} of total</div>
+    </div>
+    <div class="stat-card fade-in" style="animation-delay:0.2s">
+      <div class="stat-label">Medium</div>
+      <div class="stat-value">${fmtIndian(medium)}</div>
+      <div class="stat-sub">${pct(medium, total)} of total</div>
+    </div>
+  `;
+}
+
+// ====== RENDER SIDEBAR ======
+function renderSidebar(items, maxVal, label, clickHandler) {
+  const sidebar = document.getElementById('sidebar');
+  
+  let html = `<div class="sidebar-title">${label}</div>`;
+  
+  items.slice(0, 15).forEach((item, i) => {
+    const val = item[currentFilter] || item.total;
+    const barW = (val / maxVal * 100).toFixed(1);
+    html += `
+      <div class="rank-item fade-in" style="animation-delay:${(i*0.03).toFixed(2)}s" data-name="${item.name}">
+        <div class="rank-header">
+          <span class="rank-name">${item.name}</span>
+          <span class="rank-value">${fmtIndian(val)}</span>
+        </div>
+        <div class="rank-bar">
+          <div class="rank-bar-fill" style="width:${barW}%"></div>
+        </div>
+      </div>
+    `;
+  });
+
+  // Breakdown
+  const nat = currentView === 'national' ? MSME_DATA.national : MSME_DATA.states[currentView];
+  const microPct = (nat.micro / nat.total * 100);
+  const smallPct = (nat.small / nat.total * 100);
+  const medPct = (nat.medium / nat.total * 100);
+
+  html += `
+    <div class="breakdown">
+      <div class="breakdown-title">Enterprise breakdown</div>
+      <div class="breakdown-bar">
+        <div style="flex:${microPct};background:var(--micro-color);opacity:0.5"></div>
+        <div style="flex:${smallPct};background:var(--small-color);opacity:0.6"></div>
+        <div style="flex:${medPct};background:var(--medium-color);opacity:0.6"></div>
+      </div>
+      <div class="breakdown-labels">
+        <span class="breakdown-label"><span class="breakdown-dot" style="background:var(--micro-color)"></span>Micro ${microPct.toFixed(1)}%</span>
+        <span class="breakdown-label"><span class="breakdown-dot" style="background:var(--small-color)"></span>Small ${smallPct.toFixed(1)}%</span>
+        <span class="breakdown-label"><span class="breakdown-dot" style="background:var(--medium-color)"></span>Med ${medPct.toFixed(1)}%</span>
+      </div>
+    </div>
+  `;
+
+  sidebar.innerHTML = html;
+
+  // Click handlers
+  if (clickHandler) {
+    sidebar.querySelectorAll('.rank-item').forEach(el => {
+      el.addEventListener('click', () => clickHandler(el.dataset.name));
+    });
+  }
+}
+
+// ====== MAP RENDERING ======
+function getColorScale(values) {
+  const extent = d3.extent(values);
+  // Use sqrt scale so smaller states still get visible color on dark bg
+  if (currentFilter === 'micro' || currentFilter === 'total') {
+    return d3.scaleSequentialSqrt(t => d3.interpolateBlues(t * 0.7 + 0.3)).domain([0, extent[1]]);
+  } else if (currentFilter === 'small') {
+    return d3.scaleSequentialSqrt(t => d3.interpolateYlOrBr(t * 0.6 + 0.3)).domain([0, extent[1]]);
+  } else if (currentFilter === 'medium') {
+    return d3.scaleSequentialSqrt(t => d3.interpolateYlOrRd(t * 0.6 + 0.3)).domain([0, extent[1]]);
+  }
+  return d3.scaleSequentialSqrt(t => d3.interpolateBlues(t * 0.7 + 0.3)).domain([0, extent[1]]);
+}
+
+function renderNationalMap() {
+  currentView = 'national';
+  document.getElementById('state-detail-bar').classList.remove('visible');
+  
+  const container = document.getElementById('map-container');
+  container.innerHTML = '';
+  
+  if (!geoData) return;
+
+  const width = 700;
+  const height = 660;
+  
+  const svg = d3.select('#map-container')
+    .append('svg')
+    .attr('viewBox', `0 0 ${width} ${height}`)
+    .attr('preserveAspectRatio', 'xMidYMid meet')
+    .style('width', '100%')
+    .style('height', 'auto');
+
+  const objKey = geoData.objects.states ? 'states' : Object.keys(geoData.objects)[0];
+  const features = topojson.feature(geoData, geoData.objects[objKey]).features;
+  
+  const projection = d3.geoMercator()
+    .fitExtent([[20, 20], [width - 20, height - 20]], { type: 'FeatureCollection', features });
+  
+  const path = d3.geoPath(projection);
+
+  // Match geo features to MSME data
+  const stateDataMap = {};
+  features.forEach(f => {
+    const geoName = f.properties.st_nm || f.properties.NAME_1 || f.properties.name || f.properties.state_name || '';
+    const msmeKey = matchStateName(geoName);
+    if (msmeKey && MSME_DATA.states[msmeKey]) {
+      stateDataMap[geoName] = { name: msmeKey, ...MSME_DATA.states[msmeKey] };
+    } else {
+      stateDataMap[geoName] = null;
+    }
+  });
+
+  const values = Object.values(stateDataMap).filter(Boolean).map(d => d[currentFilter] || d.total);
+  const colorScale = getColorScale(values);
+
+  // Draw states
+  svg.selectAll('path')
+    .data(features)
+    .join('path')
+    .attr('d', path)
+    .attr('fill', d => {
+      const geoName = d.properties.st_nm || d.properties.NAME_1 || d.properties.name || d.properties.state_name || '';
+      const match = stateDataMap[geoName];
+      if (!match) return 'rgba(255,255,255,0.04)';
+      return colorScale(match[currentFilter] || match.total);
+    })
+    .attr('stroke', 'rgba(255,255,255,0.08)')
+    .attr('stroke-width', 0.5)
+    .style('cursor', 'pointer')
+    .style('transition', 'opacity 0.2s')
+    .on('mouseover', function(event, d) {
+      d3.select(this).attr('stroke', 'rgba(255,255,255,0.4)').attr('stroke-width', 1.5);
+      const geoName = d.properties.st_nm || d.properties.NAME_1 || d.properties.name || d.properties.state_name || '';
+      const match = stateDataMap[geoName];
+      if (match) showTooltip(event, match);
+    })
+    .on('mousemove', function(event) {
+      moveTooltip(event);
+    })
+    .on('mouseout', function() {
+      d3.select(this).attr('stroke', 'rgba(255,255,255,0.08)').attr('stroke-width', 0.5);
+      hideTooltip();
+    })
+    .on('click', function(event, d) {
+      const geoName = d.properties.st_nm || d.properties.NAME_1 || d.properties.name || d.properties.state_name || '';
+      const match = stateDataMap[geoName];
+      if (match) drillIntoState(match.name);
+    });
+
+  // Render stats and sidebar
+  renderStats(MSME_DATA.national, `Across ${MSME_DATA.national.states} states & UTs`);
+  
+  const stateList = Object.entries(MSME_DATA.states).map(([name, d]) => ({ name, ...d }));
+  stateList.sort((a, b) => (b[currentFilter] || b.total) - (a[currentFilter] || a.total));
+  const maxVal = stateList[0][currentFilter] || stateList[0].total;
+  
+  renderSidebar(stateList, maxVal, 'Top states by MSMEs', drillIntoState);
+}
+
+function drillIntoState(stateName) {
+  currentView = stateName;
+  const stateData = MSME_DATA.states[stateName];
+  if (!stateData || !stateData.districts) return;
+  
+  document.getElementById('state-detail-bar').classList.add('visible');
+  document.getElementById('detail-state-name').textContent = stateName;
+
+  // Show districts in sidebar
+  const districtList = Object.entries(stateData.districts)
+    .map(([name, d]) => ({ name, ...d }))
+    .sort((a, b) => (b[currentFilter] || b.total) - (a[currentFilter] || a.total));
+  
+  const maxVal = districtList[0]?.[currentFilter] || districtList[0]?.total || 1;
+  
+  renderStats(stateData, `${Object.keys(stateData.districts).length} districts`);
+  renderSidebar(districtList, maxVal, `Districts in ${stateName}`, null);
+
+  // Highlight the state on map (subtle pulse)
+  // For now just update the data displays
+}
+
+function resetToNational() {
+  renderNationalMap();
+}
+
+// ====== TOOLTIP ======
+function showTooltip(event, data) {
+  const tip = document.getElementById('tooltip');
+  const districts = data.districts ? Object.keys(data.districts).length : 0;
+  tip.innerHTML = `
+    <div class="tooltip-title">${data.name}</div>
+    <div class="tooltip-row"><span>Total</span><span>${fmtNum(data.total)}</span></div>
+    <div class="tooltip-row"><span>Micro</span><span>${fmtNum(data.micro)}</span></div>
+    <div class="tooltip-row"><span>Small</span><span>${fmtNum(data.small)}</span></div>
+    <div class="tooltip-row"><span>Medium</span><span>${fmtNum(data.medium)}</span></div>
+    ${districts ? `<div class="tooltip-row"><span>Districts</span><span>${districts}</span></div>` : ''}
+    <div style="font-size:10px;color:var(--accent);margin-top:6px">Click to explore districts</div>
+  `;
+  tip.classList.add('visible');
+  moveTooltip(event);
+}
+
+function moveTooltip(event) {
+  const tip = document.getElementById('tooltip');
+  const x = event.clientX + 16;
+  const y = event.clientY - 10;
+  tip.style.left = x + 'px';
+  tip.style.top = y + 'px';
+}
+
+function hideTooltip() {
+  document.getElementById('tooltip').classList.remove('visible');
+}
+
+// ====== FILTER BUTTONS ======
+document.getElementById('filters').addEventListener('click', (e) => {
+  if (e.target.classList.contains('filter-btn')) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    e.target.classList.add('active');
+    currentFilter = e.target.dataset.filter;
+    if (currentView === 'national') {
+      renderNationalMap();
+    } else {
+      drillIntoState(currentView);
+    }
+  }
+});
+
+// ====== STATE NAME MAPPING ======
+// Maps GeoJSON ST_NM names to our MSME data keys
+const STATE_NAME_MAP = {
+  'Andaman & Nicobar Island': 'ANDAMAN AND NICOBAR ISLANDS',
+  'Andaman & Nicobar': 'ANDAMAN AND NICOBAR ISLANDS',
+  'Andhra Pradesh': 'ANDHRA PRADESH',
+  'Arunachal Pradesh': 'ARUNACHAL PRADESH',
+  'Assam': 'ASSAM',
+  'Bihar': 'BIHAR',
+  'Chandigarh': 'CHANDIGARH',
+  'Chhattisgarh': 'CHHATTISGARH',
+  'Dadra and Nagar Haveli and Daman and Diu': 'THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU',
+  'Dadra & Nagar Haveli': 'THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU',
+  'Daman & Diu': 'THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU',
+  'NCT of Delhi': 'DELHI',
+  'Delhi': 'DELHI',
+  'Goa': 'GOA',
+  'Gujarat': 'GUJARAT',
+  'Haryana': 'HARYANA',
+  'Himachal Pradesh': 'HIMACHAL PRADESH',
+  'Jammu & Kashmir': 'JAMMU AND KASHMIR',
+  'Jammu and Kashmir': 'JAMMU AND KASHMIR',
+  'Jharkhand': 'JHARKHAND',
+  'Karnataka': 'KARNATAKA',
+  'Kerala': 'KERALA',
+  'Ladakh': 'LADAKH',
+  'Lakshadweep': 'LAKSHADWEEP',
+  'Madhya Pradesh': 'MADHYA PRADESH',
+  'Maharashtra': 'MAHARASHTRA',
+  'Manipur': 'MANIPUR',
+  'Meghalaya': 'MEGHALAYA',
+  'Mizoram': 'MIZORAM',
+  'Nagaland': 'NAGALAND',
+  'Odisha': 'ODISHA',
+  'Puducherry': 'PUDUCHERRY',
+  'Punjab': 'PUNJAB',
+  'Rajasthan': 'RAJASTHAN',
+  'Sikkim': 'SIKKIM',
+  'Tamil Nadu': 'TAMIL NADU',
+  'Telangana': 'TELANGANA',
+  'Tripura': 'TRIPURA',
+  'Uttar Pradesh': 'UTTAR PRADESH',
+  'Uttarakhand': 'UTTARAKHAND',
+  'West Bengal': 'WEST BENGAL',
+};
+
+function matchStateName(geoName) {
+  if (!geoName) return null;
+  // Direct match
+  if (STATE_NAME_MAP[geoName]) return STATE_NAME_MAP[geoName];
+  // Case-insensitive match
+  const upper = geoName.toUpperCase();
+  for (const [geo, msme] of Object.entries(STATE_NAME_MAP)) {
+    if (geo.toUpperCase() === upper) return msme;
+  }
+  // Check if geoName directly matches an MSME key
+  if (MSME_DATA.states[upper]) return upper;
+  // Fuzzy: first word match
+  for (const key of Object.keys(MSME_DATA.states)) {
+    if (key.startsWith(upper.split(' ')[0]) || upper.startsWith(key.split(' ')[0])) {
+      return key;
+    }
+  }
+  return null;
+}
+
+// ====== INIT ======
+const GEO_SOURCES = [
+  'https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@ef25ebc/topojson/india.json',
+  'https://cdn.jsdelivr.net/npm/india-topojson@1.0.0/india.json',
+  'https://unpkg.com/india-topojson@1.0.0/india.json',
+];
+
+async function init() {
+  try {
+    // Load MSME data
+    const dataResp = await fetch('./msme_data.json');
+    MSME_DATA = await dataResp.json();
+
+    // Try multiple geo sources
+    let geoLoaded = false;
+    for (const src of GEO_SOURCES) {
+      try {
+        const geoResp = await fetch(src);
+        if (geoResp.ok) {
+          geoData = await geoResp.json();
+          geoLoaded = true;
+          console.log('Loaded geo from:', src);
+          break;
+        }
+      } catch(e) { continue; }
+    }
+    
+    if (!geoLoaded) throw new Error('No geo source available');
+    
+    document.getElementById('loading').classList.add('hidden');
+    renderNationalMap();
+  } catch (err) {
+    console.error('Init error:', err);
+    document.getElementById('loading').innerHTML = `
+      <p style="color:var(--text-secondary);max-width:420px;text-align:center;line-height:1.6">
+        Could not load India map data. Please check your internet connection and try again.
+        <br><br>
+        <small style="color:var(--text-tertiary)">The app needs to fetch TopoJSON from a CDN. If you're behind a firewall, try opening this page on a different network.</small>
+      </p>
+    `;
+  }
+}
+
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,5851 @@
+{
+  "metadata": {
+    "source": "Udyam Registration Portal via data.gov.in/Kaggle",
+    "description": "District-wise MSME registration data under Udyam",
+    "license": "Open Government Data License - India",
+    "last_updated": "2025"
+  },
+  "national": {
+    "total": 35749130,
+    "micro": 35243243,
+    "small": 470990,
+    "medium": 34897,
+    "states": 36,
+    "districts": 787
+  },
+  "states": {
+    "MAHARASHTRA": {
+      "state_id": 27,
+      "micro": 5616530,
+      "small": 71797,
+      "medium": 6551,
+      "total": 5694878,
+      "districts": {
+        "AKOLA": {
+          "lg_dt_code": 467,
+          "micro": 63945,
+          "small": 651,
+          "medium": 50,
+          "total": 64646
+        },
+        "AHMEDNAGAR": {
+          "lg_dt_code": 466,
+          "micro": 215484,
+          "small": 1892,
+          "medium": 91,
+          "total": 217467
+        },
+        "BEED": {
+          "lg_dt_code": 470,
+          "micro": 86599,
+          "small": 569,
+          "medium": 38,
+          "total": 87206
+        },
+        "HINGOLI": {
+          "lg_dt_code": 477,
+          "micro": 30296,
+          "small": 233,
+          "medium": 10,
+          "total": 30539
+        },
+        "JALNA": {
+          "lg_dt_code": 479,
+          "micro": 77993,
+          "small": 541,
+          "medium": 62,
+          "total": 78596
+        },
+        "NASHIK": {
+          "lg_dt_code": 487,
+          "micro": 284329,
+          "small": 3438,
+          "medium": 183,
+          "total": 287950
+        },
+        "OSMANABAD": {
+          "lg_dt_code": 488,
+          "micro": 66035,
+          "small": 277,
+          "medium": 11,
+          "total": 66323
+        },
+        "PALGHAR": {
+          "lg_dt_code": 665,
+          "micro": 179742,
+          "small": 1663,
+          "medium": 98,
+          "total": 181503
+        },
+        "BHANDARA": {
+          "lg_dt_code": 471,
+          "micro": 40366,
+          "small": 201,
+          "medium": 6,
+          "total": 40573
+        },
+        "DHULE": {
+          "lg_dt_code": 474,
+          "micro": 53926,
+          "small": 505,
+          "medium": 35,
+          "total": 54466
+        },
+        "GONDIA": {
+          "lg_dt_code": 476,
+          "micro": 39618,
+          "small": 472,
+          "medium": 11,
+          "total": 40101
+        },
+        "KOLHAPUR": {
+          "lg_dt_code": 480,
+          "micro": 226290,
+          "small": 2347,
+          "medium": 160,
+          "total": 228797
+        },
+        "MUMBAI SUBURBAN": {
+          "lg_dt_code": 483,
+          "micro": 417581,
+          "small": 8459,
+          "medium": 994,
+          "total": 427034
+        },
+        "PUNE": {
+          "lg_dt_code": 490,
+          "micro": 854275,
+          "small": 11345,
+          "medium": 998,
+          "total": 866618
+        },
+        "RATNAGIRI": {
+          "lg_dt_code": 492,
+          "micro": 69807,
+          "small": 318,
+          "medium": 11,
+          "total": 70136
+        },
+        "SATARA": {
+          "lg_dt_code": 494,
+          "micro": 147065,
+          "small": 920,
+          "medium": 64,
+          "total": 148049
+        },
+        "WARDHA": {
+          "lg_dt_code": 498,
+          "micro": 49115,
+          "small": 367,
+          "medium": 57,
+          "total": 49539
+        },
+        "WASHIM": {
+          "lg_dt_code": 499,
+          "micro": 31542,
+          "small": 249,
+          "medium": 15,
+          "total": 31806
+        },
+        "BULDHANA": {
+          "lg_dt_code": 472,
+          "micro": 81993,
+          "small": 576,
+          "medium": 39,
+          "total": 82608
+        },
+        "JALGAON": {
+          "lg_dt_code": 478,
+          "micro": 135428,
+          "small": 1235,
+          "medium": 113,
+          "total": 136776
+        },
+        "MUMBAI": {
+          "lg_dt_code": 482,
+          "micro": 328527,
+          "small": 13063,
+          "medium": 1867,
+          "total": 343457
+        },
+        "NAGPUR": {
+          "lg_dt_code": 484,
+          "micro": 248211,
+          "small": 3669,
+          "medium": 329,
+          "total": 252209
+        },
+        "NAN DED": {
+          "lg_dt_code": 485,
+          "micro": 91518,
+          "small": 718,
+          "medium": 41,
+          "total": 92277
+        },
+        "NANDURBAR": {
+          "lg_dt_code": 486,
+          "micro": 29545,
+          "small": 280,
+          "medium": 12,
+          "total": 29837
+        },
+        "RAIGAD": {
+          "lg_dt_code": 491,
+          "micro": 192598,
+          "small": 1663,
+          "medium": 110,
+          "total": 194371
+        },
+        "SINDHUDURG": {
+          "lg_dt_code": 495,
+          "micro": 42281,
+          "small": 124,
+          "medium": 3,
+          "total": 42408
+        },
+        "AMRAVATI": {
+          "lg_dt_code": 468,
+          "micro": 92906,
+          "small": 797,
+          "medium": 43,
+          "total": 93746
+        },
+        "AURANGABAD": {
+          "lg_dt_code": 469,
+          "micro": 222921,
+          "small": 1996,
+          "medium": 181,
+          "total": 225098
+        },
+        "CHANDRAPUR": {
+          "lg_dt_code": 473,
+          "micro": 57514,
+          "small": 533,
+          "medium": 38,
+          "total": 58085
+        },
+        "GADCHIROLI": {
+          "lg_dt_code": 475,
+          "micro": 20087,
+          "small": 147,
+          "medium": 6,
+          "total": 20240
+        },
+        "LATUR": {
+          "lg_dt_code": 481,
+          "micro": 93467,
+          "small": 765,
+          "medium": 70,
+          "total": 94302
+        },
+        "PARBHANI": {
+          "lg_dt_code": 489,
+          "micro": 52987,
+          "small": 326,
+          "medium": 26,
+          "total": 53339
+        },
+        "SANGLI": {
+          "lg_dt_code": 493,
+          "micro": 135927,
+          "small": 1238,
+          "medium": 66,
+          "total": 137231
+        },
+        "SOLAPUR": {
+          "lg_dt_code": 496,
+          "micro": 208489,
+          "small": 1485,
+          "medium": 72,
+          "total": 210046
+        },
+        "THANE": {
+          "lg_dt_code": 497,
+          "micro": 584082,
+          "small": 8230,
+          "medium": 605,
+          "total": 592917
+        },
+        "YAVATMAL": {
+          "lg_dt_code": 500,
+          "micro": 64041,
+          "small": 505,
+          "medium": 36,
+          "total": 64582
+        }
+      }
+    },
+    "UTTAR PRADESH": {
+      "state_id": 9,
+      "micro": 3475411,
+      "small": 38349,
+      "medium": 2416,
+      "total": 3516176,
+      "districts": {
+        "AGRA": {
+          "lg_dt_code": 118,
+          "micro": 135002,
+          "small": 1792,
+          "medium": 134,
+          "total": 136928
+        },
+        "AYODHYA": {
+          "lg_dt_code": 140,
+          "micro": 40560,
+          "small": 317,
+          "medium": 11,
+          "total": 40888
+        },
+        "BALRAMPUR": {
+          "lg_dt_code": 127,
+          "micro": 15460,
+          "small": 111,
+          "medium": 1,
+          "total": 15572
+        },
+        "BANDA": {
+          "lg_dt_code": 128,
+          "micro": 16318,
+          "small": 147,
+          "medium": 2,
+          "total": 16467
+        },
+        "BHADOHI": {
+          "lg_dt_code": 179,
+          "micro": 28174,
+          "small": 152,
+          "medium": 2,
+          "total": 28328
+        },
+        "ETAH": {
+          "lg_dt_code": 138,
+          "micro": 22617,
+          "small": 253,
+          "medium": 11,
+          "total": 22881
+        },
+        "FATEHPUR": {
+          "lg_dt_code": 142,
+          "micro": 26033,
+          "small": 228,
+          "medium": 3,
+          "total": 26264
+        },
+        "GHAZIPUR": {
+          "lg_dt_code": 146,
+          "micro": 50437,
+          "small": 247,
+          "medium": 12,
+          "total": 50696
+        },
+        "GONDA": {
+          "lg_dt_code": 147,
+          "micro": 37000,
+          "small": 269,
+          "medium": 12,
+          "total": 37281
+        },
+        "HAPUR": {
+          "lg_dt_code": 661,
+          "micro": 32776,
+          "small": 456,
+          "medium": 31,
+          "total": 33263
+        },
+        "KASGANJ": {
+          "lg_dt_code": 633,
+          "micro": 16513,
+          "small": 153,
+          "medium": 4,
+          "total": 16670
+        },
+        "MAHARAJGANJ": {
+          "lg_dt_code": 164,
+          "micro": 32773,
+          "small": 205,
+          "medium": 13,
+          "total": 32991
+        },
+        "MATHURA": {
+          "lg_dt_code": 167,
+          "micro": 76594,
+          "small": 712,
+          "medium": 29,
+          "total": 77335
+        },
+        "MUZAFFARNAGAR": {
+          "lg_dt_code": 172,
+          "micro": 60383,
+          "small": 719,
+          "medium": 62,
+          "total": 61164
+        },
+        "RAE BARELI": {
+          "lg_dt_code": 175,
+          "micro": 41909,
+          "small": 282,
+          "medium": 10,
+          "total": 42201
+        },
+        "SAHARANPUR": {
+          "lg_dt_code": 177,
+          "micro": 82634,
+          "small": 594,
+          "medium": 21,
+          "total": 83249
+        },
+        "SAMBHAL": {
+          "lg_dt_code": 659,
+          "micro": 26773,
+          "small": 342,
+          "medium": 29,
+          "total": 27144
+        },
+        "SANT KABEER NAGAR": {
+          "lg_dt_code": 178,
+          "micro": 22358,
+          "small": 130,
+          "medium": 8,
+          "total": 22496
+        },
+        "VARANASI": {
+          "lg_dt_code": 187,
+          "micro": 120254,
+          "small": 1380,
+          "medium": 80,
+          "total": 121714
+        },
+        "AMBEDAKAR NAGAR": {
+          "lg_dt_code": 121,
+          "micro": 32856,
+          "small": 188,
+          "medium": 4,
+          "total": 33048
+        },
+        "BAHRAICH": {
+          "lg_dt_code": 125,
+          "micro": 28908,
+          "small": 315,
+          "medium": 18,
+          "total": 29241
+        },
+        "BUDAUN": {
+          "lg_dt_code": 133,
+          "micro": 30438,
+          "small": 274,
+          "medium": 7,
+          "total": 30719
+        },
+        "CHITRAKOOT": {
+          "lg_dt_code": 136,
+          "micro": 10925,
+          "small": 84,
+          "medium": 12,
+          "total": 11021
+        },
+        "GAUTAM BUDDHA NAGAR": {
+          "lg_dt_code": 144,
+          "micro": 150294,
+          "small": 3857,
+          "medium": 427,
+          "total": 154578
+        },
+        "HAMIRPUR": {
+          "lg_dt_code": 149,
+          "micro": 13793,
+          "small": 131,
+          "medium": 9,
+          "total": 13933
+        },
+        "KANPUR DEHAT": {
+          "lg_dt_code": 156,
+          "micro": 23162,
+          "small": 228,
+          "medium": 11,
+          "total": 23401
+        },
+        "KANPUR NAGAR": {
+          "lg_dt_code": 157,
+          "micro": 136482,
+          "small": 2658,
+          "medium": 194,
+          "total": 139334
+        },
+        "MEERUT": {
+          "lg_dt_code": 169,
+          "micro": 113247,
+          "small": 1305,
+          "medium": 83,
+          "total": 114635
+        },
+        "MORADABAD": {
+          "lg_dt_code": 171,
+          "micro": 71417,
+          "small": 674,
+          "medium": 26,
+          "total": 72117
+        },
+        "PRAYAGRAJ": {
+          "lg_dt_code": 120,
+          "micro": 98621,
+          "small": 986,
+          "medium": 60,
+          "total": 99667
+        },
+        "SONBHADRA": {
+          "lg_dt_code": 184,
+          "micro": 24488,
+          "small": 264,
+          "medium": 12,
+          "total": 24764
+        },
+        "UNNAO": {
+          "lg_dt_code": 186,
+          "micro": 31278,
+          "small": 228,
+          "medium": 12,
+          "total": 31518
+        },
+        "AMETHI": {
+          "lg_dt_code": 640,
+          "micro": 24214,
+          "small": 165,
+          "medium": 10,
+          "total": 24389
+        },
+        "AMROHA": {
+          "lg_dt_code": 154,
+          "micro": 25790,
+          "small": 247,
+          "medium": 10,
+          "total": 26047
+        },
+        "BALLIA": {
+          "lg_dt_code": 126,
+          "micro": 34794,
+          "small": 217,
+          "medium": 9,
+          "total": 35020
+        },
+        "BASTI": {
+          "lg_dt_code": 131,
+          "micro": 31722,
+          "small": 253,
+          "medium": 13,
+          "total": 31988
+        },
+        "CHANDAULI": {
+          "lg_dt_code": 135,
+          "micro": 26692,
+          "small": 257,
+          "medium": 29,
+          "total": 26978
+        },
+        "ETAWAH": {
+          "lg_dt_code": 139,
+          "micro": 23900,
+          "small": 216,
+          "medium": 6,
+          "total": 24122
+        },
+        "GHAZIABAD": {
+          "lg_dt_code": 145,
+          "micro": 166049,
+          "small": 3300,
+          "medium": 277,
+          "total": 169626
+        },
+        "HARDOI": {
+          "lg_dt_code": 150,
+          "micro": 41802,
+          "small": 315,
+          "medium": 10,
+          "total": 42127
+        },
+        "JAUNPUR": {
+          "lg_dt_code": 152,
+          "micro": 60748,
+          "small": 316,
+          "medium": 10,
+          "total": 61074
+        },
+        "LAKHIMPUR KHERI": {
+          "lg_dt_code": 159,
+          "micro": 34767,
+          "small": 335,
+          "medium": 8,
+          "total": 35110
+        },
+        "MIRZAPUR": {
+          "lg_dt_code": 170,
+          "micro": 35214,
+          "small": 287,
+          "medium": 14,
+          "total": 35515
+        },
+        "SHAHJAHANPUR": {
+          "lg_dt_code": 180,
+          "micro": 34992,
+          "small": 431,
+          "medium": 26,
+          "total": 35449
+        },
+        "SULTANPUR": {
+          "lg_dt_code": 185,
+          "micro": 28559,
+          "small": 190,
+          "medium": 3,
+          "total": 28752
+        },
+        "BIJNOR": {
+          "lg_dt_code": 132,
+          "micro": 43556,
+          "small": 349,
+          "medium": 13,
+          "total": 43918
+        },
+        "DEORIA": {
+          "lg_dt_code": 137,
+          "micro": 42019,
+          "small": 238,
+          "medium": 7,
+          "total": 42264
+        },
+        "FARRUKHABAD": {
+          "lg_dt_code": 141,
+          "micro": 22056,
+          "small": 160,
+          "medium": 2,
+          "total": 22218
+        },
+        "KAUSHAMBI": {
+          "lg_dt_code": 158,
+          "micro": 15806,
+          "small": 93,
+          "medium": 1,
+          "total": 15900
+        },
+        "LALITPUR": {
+          "lg_dt_code": 161,
+          "micro": 15672,
+          "small": 157,
+          "medium": 13,
+          "total": 15842
+        },
+        "LUCKNOW": {
+          "lg_dt_code": 162,
+          "micro": 193525,
+          "small": 2980,
+          "medium": 213,
+          "total": 196718
+        },
+        "MAINPURI": {
+          "lg_dt_code": 166,
+          "micro": 26448,
+          "small": 214,
+          "medium": 4,
+          "total": 26666
+        },
+        "MAU": {
+          "lg_dt_code": 168,
+          "micro": 33467,
+          "small": 141,
+          "medium": 3,
+          "total": 33611
+        },
+        "PILIBHIT": {
+          "lg_dt_code": 173,
+          "micro": 29778,
+          "small": 195,
+          "medium": 6,
+          "total": 29979
+        },
+        "PRATAPGARH": {
+          "lg_dt_code": 174,
+          "micro": 37864,
+          "small": 195,
+          "medium": 6,
+          "total": 38065
+        },
+        "RAMPUR": {
+          "lg_dt_code": 176,
+          "micro": 37700,
+          "small": 386,
+          "medium": 31,
+          "total": 38117
+        },
+        "SITAPUR": {
+          "lg_dt_code": 183,
+          "micro": 35228,
+          "small": 303,
+          "medium": 7,
+          "total": 35538
+        },
+        "ALIGARH": {
+          "lg_dt_code": 119,
+          "micro": 80457,
+          "small": 828,
+          "medium": 50,
+          "total": 81335
+        },
+        "AURAIYA": {
+          "lg_dt_code": 122,
+          "micro": 17022,
+          "small": 117,
+          "medium": 2,
+          "total": 17141
+        },
+        "AZAMGARH": {
+          "lg_dt_code": 123,
+          "micro": 65320,
+          "small": 303,
+          "medium": 6,
+          "total": 65629
+        },
+        "BAGHPAT": {
+          "lg_dt_code": 124,
+          "micro": 30796,
+          "small": 156,
+          "medium": 3,
+          "total": 30955
+        },
+        "BARABANKI": {
+          "lg_dt_code": 129,
+          "micro": 38797,
+          "small": 405,
+          "medium": 23,
+          "total": 39225
+        },
+        "BAREILLY": {
+          "lg_dt_code": 130,
+          "micro": 88466,
+          "small": 926,
+          "medium": 62,
+          "total": 89454
+        },
+        "BULANDSHAHAR": {
+          "lg_dt_code": 134,
+          "micro": 57897,
+          "small": 636,
+          "medium": 34,
+          "total": 58567
+        },
+        "FIROZABAD": {
+          "lg_dt_code": 143,
+          "micro": 45235,
+          "small": 297,
+          "medium": 25,
+          "total": 45557
+        },
+        "GORAKHAPUR": {
+          "lg_dt_code": 148,
+          "micro": 83618,
+          "small": 1075,
+          "medium": 57,
+          "total": 84750
+        },
+        "HATHRAS": {
+          "lg_dt_code": 163,
+          "micro": 26156,
+          "small": 303,
+          "medium": 19,
+          "total": 26478
+        },
+        "JALAUN": {
+          "lg_dt_code": 151,
+          "micro": 17898,
+          "small": 179,
+          "medium": 3,
+          "total": 18080
+        },
+        "JHANSI": {
+          "lg_dt_code": 153,
+          "micro": 44976,
+          "small": 574,
+          "medium": 21,
+          "total": 45571
+        },
+        "KANNAUJ": {
+          "lg_dt_code": 155,
+          "micro": 18903,
+          "small": 159,
+          "medium": 3,
+          "total": 19065
+        },
+        "KUSHINAGAR": {
+          "lg_dt_code": 160,
+          "micro": 37527,
+          "small": 261,
+          "medium": 11,
+          "total": 37799
+        },
+        "MAHOBA": {
+          "lg_dt_code": 165,
+          "micro": 11792,
+          "small": 149,
+          "medium": 6,
+          "total": 11947
+        },
+        "SHAMLI": {
+          "lg_dt_code": 660,
+          "micro": 24746,
+          "small": 155,
+          "medium": 8,
+          "total": 24909
+        },
+        "SHRAVASTI": {
+          "lg_dt_code": 181,
+          "micro": 8550,
+          "small": 40,
+          "medium": 0,
+          "total": 8590
+        },
+        "SIDDHARTHNAGAR": {
+          "lg_dt_code": 182,
+          "micro": 24416,
+          "small": 165,
+          "medium": 2,
+          "total": 24583
+        }
+      }
+    },
+    "TAMIL NADU": {
+      "state_id": 33,
+      "micro": 3331064,
+      "small": 38217,
+      "medium": 2672,
+      "total": 3371953,
+      "districts": {
+        "ARIYALUR": {
+          "lg_dt_code": 610,
+          "micro": 26742,
+          "small": 134,
+          "medium": 10,
+          "total": 26886
+        },
+        "DHARMAPURI": {
+          "lg_dt_code": 571,
+          "micro": 75583,
+          "small": 312,
+          "medium": 12,
+          "total": 75907
+        },
+        "ERODE": {
+          "lg_dt_code": 573,
+          "micro": 113357,
+          "small": 1503,
+          "medium": 89,
+          "total": 114949
+        },
+        "KANCHIPURAM": {
+          "lg_dt_code": 574,
+          "micro": 107675,
+          "small": 1701,
+          "medium": 204,
+          "total": 109580
+        },
+        "KARUR": {
+          "lg_dt_code": 576,
+          "micro": 40164,
+          "small": 448,
+          "medium": 24,
+          "total": 40636
+        },
+        "MADURAI": {
+          "lg_dt_code": 578,
+          "micro": 146185,
+          "small": 1430,
+          "medium": 80,
+          "total": 147695
+        },
+        "Mayiladuthurai": {
+          "lg_dt_code": 735,
+          "micro": 26796,
+          "small": 85,
+          "medium": 3,
+          "total": 26884
+        },
+        "PERAMBALUR": {
+          "lg_dt_code": 581,
+          "micro": 17609,
+          "small": 158,
+          "medium": 6,
+          "total": 17773
+        },
+        "PUDUKKOTTAI": {
+          "lg_dt_code": 582,
+          "micro": 58615,
+          "small": 345,
+          "medium": 13,
+          "total": 58973
+        },
+        "SIVAGANGA": {
+          "lg_dt_code": 585,
+          "micro": 46508,
+          "small": 267,
+          "medium": 12,
+          "total": 46787
+        },
+        "THE NILGIRISH": {
+          "lg_dt_code": 587,
+          "micro": 28783,
+          "small": 141,
+          "medium": 9,
+          "total": 28933
+        },
+        "TIRUVANNAMALAI": {
+          "lg_dt_code": 593,
+          "micro": 77525,
+          "small": 400,
+          "medium": 20,
+          "total": 77945
+        },
+        "VELLORE": {
+          "lg_dt_code": 595,
+          "micro": 91711,
+          "small": 702,
+          "medium": 31,
+          "total": 92444
+        },
+        "VILLUPURAM": {
+          "lg_dt_code": 596,
+          "micro": 78049,
+          "small": 497,
+          "medium": 23,
+          "total": 78569
+        },
+        "CHENNAI": {
+          "lg_dt_code": 568,
+          "micro": 366025,
+          "small": 8936,
+          "medium": 850,
+          "total": 375811
+        },
+        "Kallakurichi": {
+          "lg_dt_code": 729,
+          "micro": 29275,
+          "small": 135,
+          "medium": 8,
+          "total": 29418
+        },
+        "KANNIYAKUMARI": {
+          "lg_dt_code": 575,
+          "micro": 86530,
+          "small": 601,
+          "medium": 25,
+          "total": 87156
+        },
+        "KRISHNAGIRI": {
+          "lg_dt_code": 577,
+          "micro": 98427,
+          "small": 1013,
+          "medium": 50,
+          "total": 99490
+        },
+        "RAMANATHAPURAM": {
+          "lg_dt_code": 583,
+          "micro": 44831,
+          "small": 216,
+          "medium": 10,
+          "total": 45057
+        },
+        "Ranipet": {
+          "lg_dt_code": 731,
+          "micro": 42003,
+          "small": 144,
+          "medium": 5,
+          "total": 42152
+        },
+        "Tenkasi": {
+          "lg_dt_code": 733,
+          "micro": 39630,
+          "small": 181,
+          "medium": 4,
+          "total": 39815
+        },
+        "THIRUVALLUR": {
+          "lg_dt_code": 589,
+          "micro": 138531,
+          "small": 1795,
+          "medium": 126,
+          "total": 140452
+        },
+        "THIRUVARUR": {
+          "lg_dt_code": 590,
+          "micro": 42614,
+          "small": 186,
+          "medium": 4,
+          "total": 42804
+        },
+        "TIRUCHIRAPPALLI": {
+          "lg_dt_code": 591,
+          "micro": 108107,
+          "small": 903,
+          "medium": 41,
+          "total": 109051
+        },
+        "VIRUDHUNAGAR": {
+          "lg_dt_code": 597,
+          "micro": 80204,
+          "small": 908,
+          "medium": 61,
+          "total": 81173
+        },
+        "Chengalpattu": {
+          "lg_dt_code": 730,
+          "micro": 83680,
+          "small": 400,
+          "medium": 13,
+          "total": 84093
+        },
+        "COIMBATORE": {
+          "lg_dt_code": 569,
+          "micro": 254122,
+          "small": 4465,
+          "medium": 370,
+          "total": 258957
+        },
+        "SALEM": {
+          "lg_dt_code": 584,
+          "micro": 175624,
+          "small": 1807,
+          "medium": 100,
+          "total": 177531
+        },
+        "THENI": {
+          "lg_dt_code": 588,
+          "micro": 53962,
+          "small": 418,
+          "medium": 27,
+          "total": 54407
+        },
+        "Tirupathur": {
+          "lg_dt_code": 732,
+          "micro": 47314,
+          "small": 114,
+          "medium": 2,
+          "total": 47430
+        },
+        "TIRUPPUR": {
+          "lg_dt_code": 634,
+          "micro": 164542,
+          "small": 3348,
+          "medium": 192,
+          "total": 168082
+        },
+        "DINDIGUL": {
+          "lg_dt_code": 572,
+          "micro": 91570,
+          "small": 746,
+          "medium": 38,
+          "total": 92354
+        },
+        "NAMAKKAL": {
+          "lg_dt_code": 580,
+          "micro": 82415,
+          "small": 1266,
+          "medium": 95,
+          "total": 83776
+        },
+        "CUDDALORE": {
+          "lg_dt_code": 570,
+          "micro": 96227,
+          "small": 522,
+          "medium": 25,
+          "total": 96774
+        },
+        "NAGAPATTINAM": {
+          "lg_dt_code": 579,
+          "micro": 30833,
+          "small": 136,
+          "medium": 2,
+          "total": 30971
+        },
+        "THANJAVUR": {
+          "lg_dt_code": 586,
+          "micro": 90804,
+          "small": 584,
+          "medium": 27,
+          "total": 91415
+        },
+        "TIRUNELVELI": {
+          "lg_dt_code": 592,
+          "micro": 77407,
+          "small": 591,
+          "medium": 26,
+          "total": 78024
+        },
+        "TUTICORIN": {
+          "lg_dt_code": 594,
+          "micro": 71085,
+          "small": 679,
+          "medium": 35,
+          "total": 71799
+        }
+      }
+    },
+    "RAJASTHAN": {
+      "state_id": 8,
+      "micro": 2443974,
+      "small": 26200,
+      "medium": 1580,
+      "total": 2471754,
+      "districts": {
+        "Anoopgarh": {
+          "lg_dt_code": 776,
+          "micro": 4225,
+          "small": 11,
+          "medium": 0,
+          "total": 4236
+        },
+        "BHILWARA": {
+          "lg_dt_code": 92,
+          "micro": 108221,
+          "small": 1131,
+          "medium": 86,
+          "total": 109438
+        },
+        "BIKANER": {
+          "lg_dt_code": 93,
+          "micro": 99442,
+          "small": 1337,
+          "medium": 69,
+          "total": 100848
+        },
+        "Didwana Kuchaman": {
+          "lg_dt_code": 768,
+          "micro": 9287,
+          "small": 17,
+          "medium": 2,
+          "total": 9306
+        },
+        "JODHPUR": {
+          "lg_dt_code": 107,
+          "micro": 152183,
+          "small": 2259,
+          "medium": 115,
+          "total": 154557
+        },
+        "KARAULI": {
+          "lg_dt_code": 108,
+          "micro": 19968,
+          "small": 115,
+          "medium": 2,
+          "total": 20085
+        },
+        "Kotputli-Behror": {
+          "lg_dt_code": 782,
+          "micro": 7076,
+          "small": 16,
+          "medium": 3,
+          "total": 7095
+        },
+        "NAGAUR": {
+          "lg_dt_code": 110,
+          "micro": 89870,
+          "small": 689,
+          "medium": 19,
+          "total": 90578
+        },
+        "UDAIPUR": {
+          "lg_dt_code": 117,
+          "micro": 101117,
+          "small": 1160,
+          "medium": 80,
+          "total": 102357
+        },
+        "Balotra": {
+          "lg_dt_code": 775,
+          "micro": 4827,
+          "small": 46,
+          "medium": 1,
+          "total": 4874
+        },
+        "BANSWARA": {
+          "lg_dt_code": 88,
+          "micro": 30128,
+          "small": 167,
+          "medium": 5,
+          "total": 30300
+        },
+        "BHARATPUR": {
+          "lg_dt_code": 91,
+          "micro": 41597,
+          "small": 447,
+          "medium": 22,
+          "total": 42066
+        },
+        "BUNDI": {
+          "lg_dt_code": 94,
+          "micro": 29353,
+          "small": 228,
+          "medium": 16,
+          "total": 29597
+        },
+        "HANUMANGARH": {
+          "lg_dt_code": 101,
+          "micro": 63362,
+          "small": 440,
+          "medium": 13,
+          "total": 63815
+        },
+        "PALI": {
+          "lg_dt_code": 111,
+          "micro": 66827,
+          "small": 625,
+          "medium": 31,
+          "total": 67483
+        },
+        "Salumbar": {
+          "lg_dt_code": 777,
+          "micro": 1492,
+          "small": 2,
+          "medium": 0,
+          "total": 1494
+        },
+        "Shahpura": {
+          "lg_dt_code": 780,
+          "micro": 1419,
+          "small": 2,
+          "medium": 0,
+          "total": 1421
+        },
+        "SIKAR": {
+          "lg_dt_code": 114,
+          "micro": 96944,
+          "small": 591,
+          "medium": 18,
+          "total": 97553
+        },
+        "Beawar": {
+          "lg_dt_code": 774,
+          "micro": 6751,
+          "small": 26,
+          "medium": 1,
+          "total": 6778
+        },
+        "CHITTORGARH": {
+          "lg_dt_code": 95,
+          "micro": 59182,
+          "small": 482,
+          "medium": 14,
+          "total": 59678
+        },
+        "CHURU": {
+          "lg_dt_code": 96,
+          "micro": 61816,
+          "small": 310,
+          "medium": 9,
+          "total": 62135
+        },
+        "DAUSA": {
+          "lg_dt_code": 97,
+          "micro": 42732,
+          "small": 239,
+          "medium": 13,
+          "total": 42984
+        },
+        "Deeg": {
+          "lg_dt_code": 767,
+          "micro": 2867,
+          "small": 5,
+          "medium": 0,
+          "total": 2872
+        },
+        "DUNGARPUR": {
+          "lg_dt_code": 99,
+          "micro": 24987,
+          "small": 96,
+          "medium": 3,
+          "total": 25086
+        },
+        "JAISALMER": {
+          "lg_dt_code": 103,
+          "micro": 19764,
+          "small": 131,
+          "medium": 5,
+          "total": 19900
+        },
+        "JHALAWAR": {
+          "lg_dt_code": 105,
+          "micro": 36458,
+          "small": 305,
+          "medium": 8,
+          "total": 36771
+        },
+        "Jodhpur Gramin": {
+          "lg_dt_code": 778,
+          "micro": 6099,
+          "small": 22,
+          "medium": 4,
+          "total": 6125
+        },
+        "SIROHI": {
+          "lg_dt_code": 115,
+          "micro": 28419,
+          "small": 227,
+          "medium": 12,
+          "total": 28658
+        },
+        "TONK": {
+          "lg_dt_code": 116,
+          "micro": 39381,
+          "small": 366,
+          "medium": 11,
+          "total": 39758
+        },
+        "AJMER": {
+          "lg_dt_code": 86,
+          "micro": 122871,
+          "small": 1304,
+          "medium": 71,
+          "total": 124246
+        },
+        "ALWAR": {
+          "lg_dt_code": 87,
+          "micro": 114306,
+          "small": 1627,
+          "medium": 149,
+          "total": 116082
+        },
+        "DHOLPUR": {
+          "lg_dt_code": 98,
+          "micro": 15613,
+          "small": 143,
+          "medium": 5,
+          "total": 15761
+        },
+        "GANGANAGAR": {
+          "lg_dt_code": 100,
+          "micro": 84842,
+          "small": 798,
+          "medium": 62,
+          "total": 85702
+        },
+        "JAIPUR": {
+          "lg_dt_code": 102,
+          "micro": 457615,
+          "small": 7193,
+          "medium": 562,
+          "total": 465370
+        },
+        "JALORE": {
+          "lg_dt_code": 104,
+          "micro": 33459,
+          "small": 227,
+          "medium": 4,
+          "total": 33690
+        },
+        "JHUNJHUNU": {
+          "lg_dt_code": 106,
+          "micro": 67804,
+          "small": 366,
+          "medium": 12,
+          "total": 68182
+        },
+        "Kekri": {
+          "lg_dt_code": 781,
+          "micro": 1749,
+          "small": 5,
+          "medium": 0,
+          "total": 1754
+        },
+        "Neem Ka Thana": {
+          "lg_dt_code": 773,
+          "micro": 3483,
+          "small": 12,
+          "medium": 1,
+          "total": 3496
+        },
+        "Phalodi": {
+          "lg_dt_code": 772,
+          "micro": 3886,
+          "small": 16,
+          "medium": 1,
+          "total": 3903
+        },
+        "Sanchor": {
+          "lg_dt_code": 779,
+          "micro": 2019,
+          "small": 8,
+          "medium": 1,
+          "total": 2028
+        },
+        "BARAN": {
+          "lg_dt_code": 89,
+          "micro": 25790,
+          "small": 290,
+          "medium": 18,
+          "total": 26098
+        },
+        "BARMER": {
+          "lg_dt_code": 90,
+          "micro": 56911,
+          "small": 897,
+          "medium": 54,
+          "total": 57862
+        },
+        "Dudu": {
+          "lg_dt_code": 769,
+          "micro": 1257,
+          "small": 4,
+          "medium": 0,
+          "total": 1261
+        },
+        "Gangapurcity": {
+          "lg_dt_code": 771,
+          "micro": 2240,
+          "small": 7,
+          "medium": 0,
+          "total": 2247
+        },
+        "Jaipur Gramin": {
+          "lg_dt_code": 783,
+          "micro": 20130,
+          "small": 49,
+          "medium": 1,
+          "total": 20180
+        },
+        "Khairthal-Tijara": {
+          "lg_dt_code": 770,
+          "micro": 3838,
+          "small": 11,
+          "medium": 1,
+          "total": 3850
+        },
+        "KOTA": {
+          "lg_dt_code": 109,
+          "micro": 80410,
+          "small": 1189,
+          "medium": 69,
+          "total": 81668
+        },
+        "PRATAPGARH": {
+          "lg_dt_code": 629,
+          "micro": 18885,
+          "small": 104,
+          "medium": 1,
+          "total": 18990
+        },
+        "RAJSAMAND": {
+          "lg_dt_code": 112,
+          "micro": 44560,
+          "small": 234,
+          "medium": 4,
+          "total": 44798
+        },
+        "SAWAI MADHOPUR": {
+          "lg_dt_code": 113,
+          "micro": 26512,
+          "small": 224,
+          "medium": 2,
+          "total": 26738
+        }
+      }
+    },
+    "GUJARAT": {
+      "state_id": 24,
+      "micro": 2338640,
+      "small": 52493,
+      "medium": 4030,
+      "total": 2395163,
+      "districts": {
+        "AHMADABAD": {
+          "lg_dt_code": 438,
+          "micro": 478790,
+          "small": 12557,
+          "medium": 1151,
+          "total": 492498
+        },
+        "ANAND": {
+          "lg_dt_code": 440,
+          "micro": 57103,
+          "small": 685,
+          "medium": 33,
+          "total": 57821
+        },
+        "ARVALLI": {
+          "lg_dt_code": 672,
+          "micro": 15521,
+          "small": 195,
+          "medium": 4,
+          "total": 15720
+        },
+        "BOTAD": {
+          "lg_dt_code": 676,
+          "micro": 11517,
+          "small": 278,
+          "medium": 14,
+          "total": 11809
+        },
+        "KHEDA": {
+          "lg_dt_code": 450,
+          "micro": 41010,
+          "small": 429,
+          "medium": 22,
+          "total": 41461
+        },
+        "PORBANDAR": {
+          "lg_dt_code": 456,
+          "micro": 15847,
+          "small": 236,
+          "medium": 11,
+          "total": 16094
+        },
+        "AMRELI": {
+          "lg_dt_code": 439,
+          "micro": 25252,
+          "small": 433,
+          "medium": 31,
+          "total": 25716
+        },
+        "DEVBHOOMI DWARKA": {
+          "lg_dt_code": 674,
+          "micro": 13621,
+          "small": 179,
+          "medium": 8,
+          "total": 13808
+        },
+        "DOHAD": {
+          "lg_dt_code": 445,
+          "micro": 22343,
+          "small": 245,
+          "medium": 11,
+          "total": 22599
+        },
+        "JAMNAGAR": {
+          "lg_dt_code": 447,
+          "micro": 58066,
+          "small": 1371,
+          "medium": 93,
+          "total": 59530
+        },
+        "NARMADA": {
+          "lg_dt_code": 452,
+          "micro": 6130,
+          "small": 51,
+          "medium": 1,
+          "total": 6182
+        },
+        "NAVSARI": {
+          "lg_dt_code": 453,
+          "micro": 33750,
+          "small": 437,
+          "medium": 22,
+          "total": 34209
+        },
+        "VADODARA": {
+          "lg_dt_code": 461,
+          "micro": 178971,
+          "small": 3104,
+          "medium": 270,
+          "total": 182345
+        },
+        "BHARUCH": {
+          "lg_dt_code": 442,
+          "micro": 54476,
+          "small": 1343,
+          "medium": 80,
+          "total": 55899
+        },
+        "CHHOTAUDEPUR": {
+          "lg_dt_code": 668,
+          "micro": 8967,
+          "small": 85,
+          "medium": 5,
+          "total": 9057
+        },
+        "DANG": {
+          "lg_dt_code": 444,
+          "micro": 1823,
+          "small": 11,
+          "medium": 0,
+          "total": 1834
+        },
+        "JUNAGADH": {
+          "lg_dt_code": 448,
+          "micro": 42304,
+          "small": 769,
+          "medium": 31,
+          "total": 43104
+        },
+        "KACHCHH": {
+          "lg_dt_code": 449,
+          "micro": 89256,
+          "small": 2476,
+          "medium": 189,
+          "total": 91921
+        },
+        "MORBI": {
+          "lg_dt_code": 673,
+          "micro": 43914,
+          "small": 2424,
+          "medium": 228,
+          "total": 46566
+        },
+        "PANCH MAHALS": {
+          "lg_dt_code": 454,
+          "micro": 25521,
+          "small": 305,
+          "medium": 26,
+          "total": 25852
+        },
+        "SABAR KANTHA": {
+          "lg_dt_code": 458,
+          "micro": 31372,
+          "small": 566,
+          "medium": 36,
+          "total": 31974
+        },
+        "SURAT": {
+          "lg_dt_code": 459,
+          "micro": 460636,
+          "small": 10980,
+          "medium": 687,
+          "total": 472303
+        },
+        "VALSAD": {
+          "lg_dt_code": 462,
+          "micro": 70452,
+          "small": 1584,
+          "medium": 137,
+          "total": 72173
+        },
+        "BANAS KANTHA": {
+          "lg_dt_code": 441,
+          "micro": 58567,
+          "small": 993,
+          "medium": 54,
+          "total": 59614
+        },
+        "BHAVNAGAR": {
+          "lg_dt_code": 443,
+          "micro": 67362,
+          "small": 1274,
+          "medium": 91,
+          "total": 68727
+        },
+        "GANDHINAGAR": {
+          "lg_dt_code": 446,
+          "micro": 53053,
+          "small": 1203,
+          "medium": 94,
+          "total": 54350
+        },
+        "GIR SOMNATH": {
+          "lg_dt_code": 675,
+          "micro": 22864,
+          "small": 341,
+          "medium": 5,
+          "total": 23210
+        },
+        "MAHESANA": {
+          "lg_dt_code": 451,
+          "micro": 50123,
+          "small": 1883,
+          "medium": 197,
+          "total": 52203
+        },
+        "MAHISAGAR": {
+          "lg_dt_code": 669,
+          "micro": 9198,
+          "small": 53,
+          "medium": 1,
+          "total": 9252
+        },
+        "PATAN": {
+          "lg_dt_code": 455,
+          "micro": 22755,
+          "small": 382,
+          "medium": 20,
+          "total": 23157
+        },
+        "RAJKOT": {
+          "lg_dt_code": 457,
+          "micro": 222415,
+          "small": 4971,
+          "medium": 440,
+          "total": 227826
+        },
+        "SURENDRANAGAR": {
+          "lg_dt_code": 460,
+          "micro": 35614,
+          "small": 510,
+          "medium": 31,
+          "total": 36155
+        },
+        "TAPI": {
+          "lg_dt_code": 641,
+          "micro": 10047,
+          "small": 140,
+          "medium": 7,
+          "total": 10194
+        }
+      }
+    },
+    "KARNATAKA": {
+      "state_id": 29,
+      "micro": 1996234,
+      "small": 30458,
+      "medium": 2194,
+      "total": 2028886,
+      "districts": {
+        "KOLAR": {
+          "lg_dt_code": 542,
+          "micro": 39932,
+          "small": 485,
+          "medium": 32,
+          "total": 40449
+        },
+        "VIJAYAPURA": {
+          "lg_dt_code": 530,
+          "micro": 50672,
+          "small": 556,
+          "medium": 35,
+          "total": 51263
+        },
+        "BELAGAVI": {
+          "lg_dt_code": 527,
+          "micro": 142320,
+          "small": 1115,
+          "medium": 63,
+          "total": 143498
+        },
+        "CHITRADURGA": {
+          "lg_dt_code": 533,
+          "micro": 37022,
+          "small": 345,
+          "medium": 20,
+          "total": 37387
+        },
+        "DAKSHIN KANNAD": {
+          "lg_dt_code": 534,
+          "micro": 78200,
+          "small": 1189,
+          "medium": 77,
+          "total": 79466
+        },
+        "DAVANGERE": {
+          "lg_dt_code": 535,
+          "micro": 50702,
+          "small": 553,
+          "medium": 22,
+          "total": 51277
+        },
+        "GADAG": {
+          "lg_dt_code": 537,
+          "micro": 27637,
+          "small": 211,
+          "medium": 2,
+          "total": 27850
+        },
+        "HASSAN": {
+          "lg_dt_code": 539,
+          "micro": 51105,
+          "small": 642,
+          "medium": 27,
+          "total": 51774
+        },
+        "RAMANAGARA": {
+          "lg_dt_code": 631,
+          "micro": 35571,
+          "small": 330,
+          "medium": 19,
+          "total": 35920
+        },
+        "SHIVAMOGGA": {
+          "lg_dt_code": 547,
+          "micro": 55976,
+          "small": 590,
+          "medium": 26,
+          "total": 56592
+        },
+        "VIJAYANAGAR": {
+          "lg_dt_code": 738,
+          "micro": 16655,
+          "small": 133,
+          "medium": 1,
+          "total": 16789
+        },
+        "YADGIR": {
+          "lg_dt_code": 635,
+          "micro": 20617,
+          "small": 221,
+          "medium": 10,
+          "total": 20848
+        },
+        "BALLARI": {
+          "lg_dt_code": 528,
+          "micro": 46775,
+          "small": 891,
+          "medium": 60,
+          "total": 47726
+        },
+        "DHARWAD": {
+          "lg_dt_code": 536,
+          "micro": 76506,
+          "small": 914,
+          "medium": 62,
+          "total": 77482
+        },
+        "HAVERI": {
+          "lg_dt_code": 540,
+          "micro": 41562,
+          "small": 391,
+          "medium": 18,
+          "total": 41971
+        },
+        "MANDYA": {
+          "lg_dt_code": 544,
+          "micro": 45993,
+          "small": 418,
+          "medium": 8,
+          "total": 46419
+        },
+        "UTTAR KANNAD": {
+          "lg_dt_code": 550,
+          "micro": 45464,
+          "small": 295,
+          "medium": 3,
+          "total": 45762
+        },
+        "BAGALKOT": {
+          "lg_dt_code": 524,
+          "micro": 48736,
+          "small": 342,
+          "medium": 13,
+          "total": 49091
+        },
+        "BENGALURU (RURAL)": {
+          "lg_dt_code": 526,
+          "micro": 95372,
+          "small": 1476,
+          "medium": 140,
+          "total": 96988
+        },
+        "CHAMARAJNAGAR": {
+          "lg_dt_code": 531,
+          "micro": 21185,
+          "small": 161,
+          "medium": 4,
+          "total": 21350
+        },
+        "KALABURAGI": {
+          "lg_dt_code": 538,
+          "micro": 46158,
+          "small": 620,
+          "medium": 26,
+          "total": 46804
+        },
+        "KOPPAL": {
+          "lg_dt_code": 543,
+          "micro": 27405,
+          "small": 466,
+          "medium": 10,
+          "total": 27881
+        },
+        "RAICHUR": {
+          "lg_dt_code": 546,
+          "micro": 35384,
+          "small": 693,
+          "medium": 36,
+          "total": 36113
+        },
+        "TUMAKURU": {
+          "lg_dt_code": 548,
+          "micro": 74652,
+          "small": 833,
+          "medium": 31,
+          "total": 75516
+        },
+        "UDUPI": {
+          "lg_dt_code": 549,
+          "micro": 47349,
+          "small": 602,
+          "medium": 46,
+          "total": 47997
+        },
+        "BENGALURU (URBAN)": {
+          "lg_dt_code": 525,
+          "micro": 508849,
+          "small": 13519,
+          "medium": 1274,
+          "total": 523642
+        },
+        "BIDAR": {
+          "lg_dt_code": 529,
+          "micro": 36193,
+          "small": 319,
+          "medium": 19,
+          "total": 36531
+        },
+        "CHIKBALLAPUR": {
+          "lg_dt_code": 630,
+          "micro": 34314,
+          "small": 298,
+          "medium": 13,
+          "total": 34625
+        },
+        "CHIKKAMAGALURU": {
+          "lg_dt_code": 532,
+          "micro": 30977,
+          "small": 359,
+          "medium": 15,
+          "total": 31351
+        },
+        "KODAGU": {
+          "lg_dt_code": 541,
+          "micro": 16273,
+          "small": 232,
+          "medium": 22,
+          "total": 16527
+        },
+        "MYSURU": {
+          "lg_dt_code": 545,
+          "micro": 110678,
+          "small": 1259,
+          "medium": 60,
+          "total": 111997
+        }
+      }
+    },
+    "MADHYA PRADESH": {
+      "state_id": 23,
+      "micro": 1743249,
+      "small": 19096,
+      "medium": 1133,
+      "total": 1763478,
+      "districts": {
+        "BHOPAL": {
+          "lg_dt_code": 396,
+          "micro": 114809,
+          "small": 1626,
+          "medium": 118,
+          "total": 116553
+        },
+        "DAMOH": {
+          "lg_dt_code": 400,
+          "micro": 17769,
+          "small": 141,
+          "medium": 5,
+          "total": 17915
+        },
+        "GUNA": {
+          "lg_dt_code": 406,
+          "micro": 31569,
+          "small": 257,
+          "medium": 10,
+          "total": 31836
+        },
+        "MANDSAUR": {
+          "lg_dt_code": 416,
+          "micro": 51087,
+          "small": 383,
+          "medium": 9,
+          "total": 51479
+        },
+        "NARSINGHPUR": {
+          "lg_dt_code": 418,
+          "micro": 21864,
+          "small": 228,
+          "medium": 10,
+          "total": 22102
+        },
+        "PANNA": {
+          "lg_dt_code": 420,
+          "micro": 12173,
+          "small": 49,
+          "medium": 0,
+          "total": 12222
+        },
+        "BALAGHAT": {
+          "lg_dt_code": 392,
+          "micro": 30561,
+          "small": 206,
+          "medium": 4,
+          "total": 30771
+        },
+        "BURHANPUR": {
+          "lg_dt_code": 397,
+          "micro": 18582,
+          "small": 167,
+          "medium": 7,
+          "total": 18756
+        },
+        "DATIA": {
+          "lg_dt_code": 401,
+          "micro": 13704,
+          "small": 122,
+          "medium": 0,
+          "total": 13826
+        },
+        "DEWAS": {
+          "lg_dt_code": 402,
+          "micro": 49180,
+          "small": 377,
+          "medium": 29,
+          "total": 49586
+        },
+        "DHAR": {
+          "lg_dt_code": 403,
+          "micro": 54921,
+          "small": 636,
+          "medium": 73,
+          "total": 55630
+        },
+        "DINDORI": {
+          "lg_dt_code": 404,
+          "micro": 7765,
+          "small": 29,
+          "medium": 0,
+          "total": 7794
+        },
+        "EAST NIMAR": {
+          "lg_dt_code": 405,
+          "micro": 25626,
+          "small": 291,
+          "medium": 9,
+          "total": 25926
+        },
+        "GWALIOR": {
+          "lg_dt_code": 407,
+          "micro": 80078,
+          "small": 998,
+          "medium": 59,
+          "total": 81135
+        },
+        "JHABUA": {
+          "lg_dt_code": 412,
+          "micro": 16297,
+          "small": 103,
+          "medium": 5,
+          "total": 16405
+        },
+        "KHARGONE": {
+          "lg_dt_code": 414,
+          "micro": 40872,
+          "small": 355,
+          "medium": 18,
+          "total": 41245
+        },
+        "Maihar": {
+          "lg_dt_code": 784,
+          "micro": 1276,
+          "small": 9,
+          "medium": 2,
+          "total": 1287
+        },
+        "Pandhurna": {
+          "lg_dt_code": 785,
+          "micro": 1125,
+          "small": 5,
+          "medium": 0,
+          "total": 1130
+        },
+        "RAJGARH": {
+          "lg_dt_code": 422,
+          "micro": 49263,
+          "small": 345,
+          "medium": 18,
+          "total": 49626
+        },
+        "RATLAM": {
+          "lg_dt_code": 423,
+          "micro": 48125,
+          "small": 517,
+          "medium": 20,
+          "total": 48662
+        },
+        "SHAHDOL": {
+          "lg_dt_code": 429,
+          "micro": 17098,
+          "small": 124,
+          "medium": 1,
+          "total": 17223
+        },
+        "SIDHI": {
+          "lg_dt_code": 433,
+          "micro": 13764,
+          "small": 74,
+          "medium": 1,
+          "total": 13839
+        },
+        "VIDISHA": {
+          "lg_dt_code": 437,
+          "micro": 33408,
+          "small": 314,
+          "medium": 8,
+          "total": 33730
+        },
+        "AGAR MALWA": {
+          "lg_dt_code": 667,
+          "micro": 19250,
+          "small": 120,
+          "medium": 3,
+          "total": 19373
+        },
+        "ASHOKNAGAR": {
+          "lg_dt_code": 391,
+          "micro": 15094,
+          "small": 143,
+          "medium": 4,
+          "total": 15241
+        },
+        "BHIND": {
+          "lg_dt_code": 395,
+          "micro": 19436,
+          "small": 120,
+          "medium": 6,
+          "total": 19562
+        },
+        "CHHATARPUR": {
+          "lg_dt_code": 398,
+          "micro": 25456,
+          "small": 271,
+          "medium": 7,
+          "total": 25734
+        },
+        "HOSHANGABAD": {
+          "lg_dt_code": 409,
+          "micro": 27221,
+          "small": 301,
+          "medium": 34,
+          "total": 27556
+        },
+        "JABALPUR": {
+          "lg_dt_code": 411,
+          "micro": 70573,
+          "small": 867,
+          "medium": 48,
+          "total": 71488
+        },
+        "RAISEN": {
+          "lg_dt_code": 421,
+          "micro": 26182,
+          "small": 328,
+          "medium": 21,
+          "total": 26531
+        },
+        "SATNA": {
+          "lg_dt_code": 426,
+          "micro": 34890,
+          "small": 376,
+          "medium": 22,
+          "total": 35288
+        },
+        "SEONI": {
+          "lg_dt_code": 428,
+          "micro": 23236,
+          "small": 235,
+          "medium": 7,
+          "total": 23478
+        },
+        "SHEOPUR": {
+          "lg_dt_code": 431,
+          "micro": 6229,
+          "small": 90,
+          "medium": 1,
+          "total": 6320
+        },
+        "SHIVPURI": {
+          "lg_dt_code": 432,
+          "micro": 25050,
+          "small": 262,
+          "medium": 4,
+          "total": 25316
+        },
+        "SINGRAULI": {
+          "lg_dt_code": 638,
+          "micro": 17543,
+          "small": 174,
+          "medium": 5,
+          "total": 17722
+        },
+        "UMARIA": {
+          "lg_dt_code": 436,
+          "micro": 7181,
+          "small": 43,
+          "medium": 2,
+          "total": 7226
+        },
+        "ANUPPUR": {
+          "lg_dt_code": 390,
+          "micro": 10254,
+          "small": 59,
+          "medium": 2,
+          "total": 10315
+        },
+        "BETUL": {
+          "lg_dt_code": 394,
+          "micro": 30064,
+          "small": 202,
+          "medium": 9,
+          "total": 30275
+        },
+        "CHHINDWARA": {
+          "lg_dt_code": 399,
+          "micro": 47907,
+          "small": 405,
+          "medium": 29,
+          "total": 48341
+        },
+        "INDORE": {
+          "lg_dt_code": 410,
+          "micro": 197711,
+          "small": 4248,
+          "medium": 327,
+          "total": 202286
+        },
+        "KATNI": {
+          "lg_dt_code": 413,
+          "micro": 22907,
+          "small": 423,
+          "medium": 36,
+          "total": 23366
+        },
+        "MANDLA": {
+          "lg_dt_code": 415,
+          "micro": 14867,
+          "small": 127,
+          "medium": 1,
+          "total": 14995
+        },
+        "MAUGANJ": {
+          "lg_dt_code": 766,
+          "micro": 1259,
+          "small": 2,
+          "medium": 0,
+          "total": 1261
+        },
+        "NIWARI": {
+          "lg_dt_code": 722,
+          "micro": 3524,
+          "small": 30,
+          "medium": 1,
+          "total": 3555
+        },
+        "SAGAR": {
+          "lg_dt_code": 425,
+          "micro": 45854,
+          "small": 406,
+          "medium": 20,
+          "total": 46280
+        },
+        "SEHORE": {
+          "lg_dt_code": 427,
+          "micro": 39199,
+          "small": 310,
+          "medium": 9,
+          "total": 39518
+        },
+        "UJJAIN": {
+          "lg_dt_code": 435,
+          "micro": 74547,
+          "small": 603,
+          "medium": 23,
+          "total": 75173
+        },
+        "ALIRAJPUR": {
+          "lg_dt_code": 639,
+          "micro": 7478,
+          "small": 40,
+          "medium": 0,
+          "total": 7518
+        },
+        "BARWANI": {
+          "lg_dt_code": 393,
+          "micro": 23423,
+          "small": 220,
+          "medium": 14,
+          "total": 23657
+        },
+        "HARDA": {
+          "lg_dt_code": 408,
+          "micro": 13342,
+          "small": 137,
+          "medium": 5,
+          "total": 13484
+        },
+        "MORENA": {
+          "lg_dt_code": 417,
+          "micro": 30071,
+          "small": 260,
+          "medium": 24,
+          "total": 30355
+        },
+        "NEEMUCH": {
+          "lg_dt_code": 419,
+          "micro": 27636,
+          "small": 301,
+          "medium": 15,
+          "total": 27952
+        },
+        "REWA": {
+          "lg_dt_code": 424,
+          "micro": 39346,
+          "small": 288,
+          "medium": 8,
+          "total": 39642
+        },
+        "SHAJAPUR": {
+          "lg_dt_code": 430,
+          "micro": 32421,
+          "small": 212,
+          "medium": 33,
+          "total": 32666
+        },
+        "TIKAMGARH": {
+          "lg_dt_code": 434,
+          "micro": 13182,
+          "small": 137,
+          "medium": 7,
+          "total": 13326
+        }
+      }
+    },
+    "WEST BENGAL": {
+      "state_id": 19,
+      "micro": 1564634,
+      "small": 22957,
+      "medium": 1649,
+      "total": 1589240,
+      "districts": {
+        "DARJEELING": {
+          "lg_dt_code": 309,
+          "micro": 45671,
+          "small": 946,
+          "medium": 46,
+          "total": 46663
+        },
+        "KALIMPONG": {
+          "lg_dt_code": 702,
+          "micro": 5643,
+          "small": 13,
+          "medium": 1,
+          "total": 5657
+        },
+        "COOCHBEHAR": {
+          "lg_dt_code": 308,
+          "micro": 42266,
+          "small": 268,
+          "medium": 5,
+          "total": 42539
+        },
+        "DAKSHIN DINAJPUR": {
+          "lg_dt_code": 310,
+          "micro": 22136,
+          "small": 161,
+          "medium": 4,
+          "total": 22301
+        },
+        "EAST MEDINIPUR": {
+          "lg_dt_code": 317,
+          "micro": 109040,
+          "small": 1038,
+          "medium": 30,
+          "total": 110108
+        },
+        "JALPAIGURI": {
+          "lg_dt_code": 314,
+          "micro": 42612,
+          "small": 497,
+          "medium": 21,
+          "total": 43130
+        },
+        "KOLKOTA": {
+          "lg_dt_code": 315,
+          "micro": 144491,
+          "small": 8240,
+          "medium": 979,
+          "total": 153710
+        },
+        "ALIPURDUAR": {
+          "lg_dt_code": 664,
+          "micro": 23786,
+          "small": 174,
+          "medium": 5,
+          "total": 23965
+        },
+        "HOOGHLY": {
+          "lg_dt_code": 312,
+          "micro": 88035,
+          "small": 928,
+          "medium": 35,
+          "total": 88998
+        },
+        "Jhargram": {
+          "lg_dt_code": 703,
+          "micro": 11542,
+          "small": 63,
+          "medium": 1,
+          "total": 11606
+        },
+        "MALDA": {
+          "lg_dt_code": 316,
+          "micro": 62567,
+          "small": 463,
+          "medium": 11,
+          "total": 63041
+        },
+        "NADIA": {
+          "lg_dt_code": 320,
+          "micro": 80248,
+          "small": 557,
+          "medium": 10,
+          "total": 80815
+        },
+        "NORTH 24 PRAGANAS": {
+          "lg_dt_code": 303,
+          "micro": 186201,
+          "small": 1998,
+          "medium": 115,
+          "total": 188314
+        },
+        "PASCHIM BARDHAMAN": {
+          "lg_dt_code": 704,
+          "micro": 56097,
+          "small": 880,
+          "medium": 74,
+          "total": 57051
+        },
+        "PURBA BARDHAMAN": {
+          "lg_dt_code": 306,
+          "micro": 77572,
+          "small": 955,
+          "medium": 23,
+          "total": 78550
+        },
+        "PURULIA": {
+          "lg_dt_code": 321,
+          "micro": 26901,
+          "small": 219,
+          "medium": 6,
+          "total": 27126
+        },
+        "UTTAR DINAJPUR": {
+          "lg_dt_code": 311,
+          "micro": 45513,
+          "small": 543,
+          "medium": 12,
+          "total": 46068
+        },
+        "BANKURA": {
+          "lg_dt_code": 305,
+          "micro": 38452,
+          "small": 309,
+          "medium": 12,
+          "total": 38773
+        },
+        "BIRBHUM": {
+          "lg_dt_code": 307,
+          "micro": 52127,
+          "small": 480,
+          "medium": 11,
+          "total": 52618
+        },
+        "HOWRAH": {
+          "lg_dt_code": 313,
+          "micro": 94171,
+          "small": 1740,
+          "medium": 92,
+          "total": 96003
+        },
+        "MURSHIDABAD": {
+          "lg_dt_code": 319,
+          "micro": 102477,
+          "small": 797,
+          "medium": 28,
+          "total": 103302
+        },
+        "SOUTH 24 PRAGANAS": {
+          "lg_dt_code": 304,
+          "micro": 128523,
+          "small": 949,
+          "medium": 99,
+          "total": 129571
+        },
+        "WEST MEDINIPUR": {
+          "lg_dt_code": 318,
+          "micro": 78563,
+          "small": 739,
+          "medium": 29,
+          "total": 79331
+        }
+      }
+    },
+    "ANDHRA PRADESH": {
+      "state_id": 28,
+      "micro": 1533333,
+      "small": 16273,
+      "medium": 920,
+      "total": 1550526,
+      "districts": {
+        "Eluru": {
+          "lg_dt_code": 748,
+          "micro": 45642,
+          "small": 205,
+          "medium": 8,
+          "total": 45855
+        },
+        "Kakinada": {
+          "lg_dt_code": 746,
+          "micro": 50613,
+          "small": 201,
+          "medium": 8,
+          "total": 50822
+        },
+        "NTR": {
+          "lg_dt_code": 749,
+          "micro": 67219,
+          "small": 337,
+          "medium": 14,
+          "total": 67570
+        },
+        "Tirupati": {
+          "lg_dt_code": 752,
+          "micro": 55723,
+          "small": 216,
+          "medium": 12,
+          "total": 55951
+        },
+        "VISAKHAPATNAM": {
+          "lg_dt_code": 520,
+          "micro": 99700,
+          "small": 1771,
+          "medium": 140,
+          "total": 101611
+        },
+        "Y.S.R": {
+          "lg_dt_code": 504,
+          "micro": 76803,
+          "small": 711,
+          "medium": 29,
+          "total": 77543
+        },
+        "KRISHNA": {
+          "lg_dt_code": 510,
+          "micro": 91079,
+          "small": 1943,
+          "medium": 108,
+          "total": 93130
+        },
+        "KURNOOL": {
+          "lg_dt_code": 511,
+          "micro": 88915,
+          "small": 763,
+          "medium": 39,
+          "total": 89717
+        },
+        "Anakapalli": {
+          "lg_dt_code": 744,
+          "micro": 29019,
+          "small": 98,
+          "medium": 5,
+          "total": 29122
+        },
+        "ANANTHAPUR": {
+          "lg_dt_code": 502,
+          "micro": 95623,
+          "small": 717,
+          "medium": 34,
+          "total": 96374
+        },
+        "Konaseema": {
+          "lg_dt_code": 747,
+          "micro": 35591,
+          "small": 130,
+          "medium": 10,
+          "total": 35731
+        },
+        "Palnadu": {
+          "lg_dt_code": 751,
+          "micro": 38783,
+          "small": 167,
+          "medium": 2,
+          "total": 38952
+        },
+        "Parvathipuram Manyam": {
+          "lg_dt_code": 743,
+          "micro": 10099,
+          "small": 38,
+          "medium": 0,
+          "total": 10137
+        },
+        "Sri Sathya Sai": {
+          "lg_dt_code": 754,
+          "micro": 38045,
+          "small": 97,
+          "medium": 3,
+          "total": 38145
+        },
+        "VIZIANAGARAM": {
+          "lg_dt_code": 521,
+          "micro": 43788,
+          "small": 336,
+          "medium": 16,
+          "total": 44140
+        },
+        "Bapatla": {
+          "lg_dt_code": 750,
+          "micro": 30750,
+          "small": 113,
+          "medium": 1,
+          "total": 30864
+        },
+        "CHITOOR": {
+          "lg_dt_code": 503,
+          "micro": 76631,
+          "small": 774,
+          "medium": 44,
+          "total": 77449
+        },
+        "EAST GODAVARI": {
+          "lg_dt_code": 505,
+          "micro": 84648,
+          "small": 1420,
+          "medium": 100,
+          "total": 86168
+        },
+        "SPSR NELLORE": {
+          "lg_dt_code": 515,
+          "micro": 84259,
+          "small": 1067,
+          "medium": 52,
+          "total": 85378
+        },
+        "SRIKAKULAM": {
+          "lg_dt_code": 519,
+          "micro": 48176,
+          "small": 398,
+          "medium": 17,
+          "total": 48591
+        },
+        "Alluri Sitharama Raju": {
+          "lg_dt_code": 745,
+          "micro": 5451,
+          "small": 8,
+          "medium": 0,
+          "total": 5459
+        },
+        "Annamayya": {
+          "lg_dt_code": 753,
+          "micro": 39566,
+          "small": 122,
+          "medium": 5,
+          "total": 39693
+        },
+        "GUNTUR": {
+          "lg_dt_code": 506,
+          "micro": 97765,
+          "small": 2095,
+          "medium": 131,
+          "total": 99991
+        },
+        "Nandyal": {
+          "lg_dt_code": 755,
+          "micro": 47363,
+          "small": 162,
+          "medium": 5,
+          "total": 47530
+        },
+        "PRAKASAM": {
+          "lg_dt_code": 517,
+          "micro": 63793,
+          "small": 731,
+          "medium": 25,
+          "total": 64549
+        },
+        "WEST GODAVARI": {
+          "lg_dt_code": 523,
+          "micro": 88289,
+          "small": 1653,
+          "medium": 112,
+          "total": 90054
+        }
+      }
+    },
+    "BIHAR": {
+      "state_id": 10,
+      "micro": 1446647,
+      "small": 11490,
+      "medium": 548,
+      "total": 1458685,
+      "districts": {
+        "DARBHANGA": {
+          "lg_dt_code": 195,
+          "micro": 48191,
+          "small": 328,
+          "medium": 15,
+          "total": 48534
+        },
+        "GOPALGANJ": {
+          "lg_dt_code": 197,
+          "micro": 30981,
+          "small": 180,
+          "medium": 10,
+          "total": 31171
+        },
+        "MADHUBANI": {
+          "lg_dt_code": 206,
+          "micro": 49249,
+          "small": 235,
+          "medium": 4,
+          "total": 49488
+        },
+        "NALANDA": {
+          "lg_dt_code": 209,
+          "micro": 36549,
+          "small": 242,
+          "medium": 4,
+          "total": 36795
+        },
+        "ROHTAS": {
+          "lg_dt_code": 215,
+          "micro": 36432,
+          "small": 395,
+          "medium": 3,
+          "total": 36830
+        },
+        "SUPAUL": {
+          "lg_dt_code": 223,
+          "micro": 31005,
+          "small": 186,
+          "medium": 5,
+          "total": 31196
+        },
+        "ARARIA": {
+          "lg_dt_code": 188,
+          "micro": 36029,
+          "small": 335,
+          "medium": 9,
+          "total": 36373
+        },
+        "KISHANGANJ": {
+          "lg_dt_code": 203,
+          "micro": 18245,
+          "small": 144,
+          "medium": 5,
+          "total": 18394
+        },
+        "MADHEPURA": {
+          "lg_dt_code": 205,
+          "micro": 24231,
+          "small": 196,
+          "medium": 8,
+          "total": 24435
+        },
+        "SHEIKHPURA": {
+          "lg_dt_code": 219,
+          "micro": 8868,
+          "small": 39,
+          "medium": 1,
+          "total": 8908
+        },
+        "SHEOHAR": {
+          "lg_dt_code": 220,
+          "micro": 8328,
+          "small": 22,
+          "medium": 2,
+          "total": 8352
+        },
+        "SITAMARHI": {
+          "lg_dt_code": 221,
+          "micro": 39988,
+          "small": 218,
+          "medium": 7,
+          "total": 40213
+        },
+        "BANKA": {
+          "lg_dt_code": 190,
+          "micro": 24615,
+          "small": 97,
+          "medium": 1,
+          "total": 24713
+        },
+        "BEGUSARAI": {
+          "lg_dt_code": 191,
+          "micro": 45101,
+          "small": 332,
+          "medium": 22,
+          "total": 45455
+        },
+        "BHAGALPUR": {
+          "lg_dt_code": 192,
+          "micro": 54951,
+          "small": 351,
+          "medium": 17,
+          "total": 55319
+        },
+        "GAYA": {
+          "lg_dt_code": 196,
+          "micro": 58606,
+          "small": 440,
+          "medium": 12,
+          "total": 59058
+        },
+        "JAMUI": {
+          "lg_dt_code": 198,
+          "micro": 20817,
+          "small": 112,
+          "medium": 2,
+          "total": 20931
+        },
+        "KAIMUR (BHABUA)": {
+          "lg_dt_code": 200,
+          "micro": 15631,
+          "small": 264,
+          "medium": 7,
+          "total": 15902
+        },
+        "MUZAFFARPUR": {
+          "lg_dt_code": 208,
+          "micro": 84827,
+          "small": 740,
+          "medium": 31,
+          "total": 85598
+        },
+        "PASHCHIM  CHAMPARAN": {
+          "lg_dt_code": 211,
+          "micro": 43690,
+          "small": 262,
+          "medium": 5,
+          "total": 43957
+        },
+        "SAMASTIPUR": {
+          "lg_dt_code": 217,
+          "micro": 60352,
+          "small": 404,
+          "medium": 11,
+          "total": 60767
+        },
+        "SARAN": {
+          "lg_dt_code": 218,
+          "micro": 42367,
+          "small": 250,
+          "medium": 9,
+          "total": 42626
+        },
+        "ARWAL": {
+          "lg_dt_code": 611,
+          "micro": 7315,
+          "small": 38,
+          "medium": 0,
+          "total": 7353
+        },
+        "BHOJPUR": {
+          "lg_dt_code": 193,
+          "micro": 28153,
+          "small": 247,
+          "medium": 9,
+          "total": 28409
+        },
+        "JEHANABAD": {
+          "lg_dt_code": 199,
+          "micro": 12417,
+          "small": 92,
+          "medium": 0,
+          "total": 12509
+        },
+        "KATIHAR": {
+          "lg_dt_code": 201,
+          "micro": 39197,
+          "small": 305,
+          "medium": 9,
+          "total": 39511
+        },
+        "KHAGARIA": {
+          "lg_dt_code": 202,
+          "micro": 22138,
+          "small": 168,
+          "medium": 13,
+          "total": 22319
+        },
+        "NAWADA": {
+          "lg_dt_code": 210,
+          "micro": 25999,
+          "small": 149,
+          "medium": 3,
+          "total": 26151
+        },
+        "PURBI  CHAMPARAN": {
+          "lg_dt_code": 213,
+          "micro": 71794,
+          "small": 568,
+          "medium": 82,
+          "total": 72444
+        },
+        "PURNIA": {
+          "lg_dt_code": 214,
+          "micro": 53931,
+          "small": 659,
+          "medium": 47,
+          "total": 54637
+        },
+        "SIWAN": {
+          "lg_dt_code": 222,
+          "micro": 37560,
+          "small": 229,
+          "medium": 2,
+          "total": 37791
+        },
+        "VAISHALI": {
+          "lg_dt_code": 224,
+          "micro": 55753,
+          "small": 285,
+          "medium": 8,
+          "total": 56046
+        },
+        "AURANGABAD": {
+          "lg_dt_code": 189,
+          "micro": 30146,
+          "small": 252,
+          "medium": 6,
+          "total": 30404
+        },
+        "BUXAR": {
+          "lg_dt_code": 194,
+          "micro": 19236,
+          "small": 174,
+          "medium": 5,
+          "total": 19415
+        },
+        "LAKHISARAI": {
+          "lg_dt_code": 204,
+          "micro": 11261,
+          "small": 71,
+          "medium": 1,
+          "total": 11333
+        },
+        "MUNGER": {
+          "lg_dt_code": 207,
+          "micro": 19146,
+          "small": 66,
+          "medium": 0,
+          "total": 19212
+        },
+        "PATNA": {
+          "lg_dt_code": 212,
+          "micro": 167835,
+          "small": 2254,
+          "medium": 168,
+          "total": 170257
+        },
+        "SAHARSA": {
+          "lg_dt_code": 216,
+          "micro": 25713,
+          "small": 161,
+          "medium": 5,
+          "total": 25879
+        }
+      }
+    },
+    "PUNJAB": {
+      "state_id": 3,
+      "micro": 1280716,
+      "small": 16346,
+      "medium": 1178,
+      "total": 1298240,
+      "districts": {
+        "FAZILKA": {
+          "lg_dt_code": 651,
+          "micro": 34753,
+          "small": 297,
+          "medium": 27,
+          "total": 35077
+        },
+        "FIROZEPUR": {
+          "lg_dt_code": 31,
+          "micro": 37805,
+          "small": 224,
+          "medium": 10,
+          "total": 38039
+        },
+        "MALERKOTLA": {
+          "lg_dt_code": 737,
+          "micro": 11826,
+          "small": 38,
+          "medium": 3,
+          "total": 11867
+        },
+        "SHAHID BHAGAT SINGH NAGAR": {
+          "lg_dt_code": 40,
+          "micro": 26278,
+          "small": 110,
+          "medium": 5,
+          "total": 26393
+        },
+        "AMRITSAR": {
+          "lg_dt_code": 27,
+          "micro": 106050,
+          "small": 1188,
+          "medium": 74,
+          "total": 107312
+        },
+        "BARNALA": {
+          "lg_dt_code": 605,
+          "micro": 27384,
+          "small": 201,
+          "medium": 5,
+          "total": 27590
+        },
+        "MANSA": {
+          "lg_dt_code": 37,
+          "micro": 24851,
+          "small": 196,
+          "medium": 6,
+          "total": 25053
+        },
+        "MOGA": {
+          "lg_dt_code": 38,
+          "micro": 46425,
+          "small": 266,
+          "medium": 15,
+          "total": 46706
+        },
+        "SAS NAGAR": {
+          "lg_dt_code": 608,
+          "micro": 95685,
+          "small": 1283,
+          "medium": 115,
+          "total": 97083
+        },
+        "FATEHGARH SAHIB": {
+          "lg_dt_code": 30,
+          "micro": 25799,
+          "small": 1326,
+          "medium": 200,
+          "total": 27325
+        },
+        "GURDASPUR": {
+          "lg_dt_code": 32,
+          "micro": 46971,
+          "small": 293,
+          "medium": 16,
+          "total": 47280
+        },
+        "KAPURTHALA": {
+          "lg_dt_code": 35,
+          "micro": 39694,
+          "small": 277,
+          "medium": 14,
+          "total": 39985
+        },
+        "PATHANKOT": {
+          "lg_dt_code": 662,
+          "micro": 20426,
+          "small": 195,
+          "medium": 8,
+          "total": 20629
+        },
+        "PATIALA": {
+          "lg_dt_code": 41,
+          "micro": 99226,
+          "small": 896,
+          "medium": 69,
+          "total": 100191
+        },
+        "TARN TARAN": {
+          "lg_dt_code": 609,
+          "micro": 29595,
+          "small": 113,
+          "medium": 6,
+          "total": 29714
+        },
+        "FARIDKOT": {
+          "lg_dt_code": 29,
+          "micro": 26933,
+          "small": 169,
+          "medium": 13,
+          "total": 27115
+        },
+        "SANGRUR": {
+          "lg_dt_code": 43,
+          "micro": 54984,
+          "small": 615,
+          "medium": 22,
+          "total": 55621
+        },
+        "BATHINDA": {
+          "lg_dt_code": 28,
+          "micro": 59049,
+          "small": 670,
+          "medium": 40,
+          "total": 59759
+        },
+        "HOSHIARPUR": {
+          "lg_dt_code": 33,
+          "micro": 55392,
+          "small": 363,
+          "medium": 12,
+          "total": 55767
+        },
+        "JALANDHAR": {
+          "lg_dt_code": 34,
+          "micro": 125081,
+          "small": 1491,
+          "medium": 98,
+          "total": 126670
+        },
+        "LUDHIANA": {
+          "lg_dt_code": 36,
+          "micro": 229680,
+          "small": 5692,
+          "medium": 396,
+          "total": 235768
+        },
+        "RUPNAGAR": {
+          "lg_dt_code": 42,
+          "micro": 24928,
+          "small": 168,
+          "medium": 10,
+          "total": 25106
+        },
+        "SRI MUKTSAR SAHIB": {
+          "lg_dt_code": 39,
+          "micro": 31901,
+          "small": 275,
+          "medium": 14,
+          "total": 32190
+        }
+      }
+    },
+    "TELANGANA": {
+      "state_id": 36,
+      "micro": 1271165,
+      "small": 19293,
+      "medium": 1711,
+      "total": 1292169,
+      "districts": {
+        "BHADRADRI KOTHAGUDEM": {
+          "lg_dt_code": 690,
+          "micro": 22551,
+          "small": 180,
+          "medium": 3,
+          "total": 22734
+        },
+        "JANGOAN": {
+          "lg_dt_code": 689,
+          "micro": 14314,
+          "small": 92,
+          "medium": 0,
+          "total": 14406
+        },
+        "KAMAREDDY": {
+          "lg_dt_code": 685,
+          "micro": 23411,
+          "small": 136,
+          "medium": 4,
+          "total": 23551
+        },
+        "KHAMMAM": {
+          "lg_dt_code": 509,
+          "micro": 42616,
+          "small": 435,
+          "medium": 17,
+          "total": 43068
+        },
+        "KOMARAM BHEEM ASIFABAD": {
+          "lg_dt_code": 699,
+          "micro": 10407,
+          "small": 47,
+          "medium": 2,
+          "total": 10456
+        },
+        "RANGA REDDI": {
+          "lg_dt_code": 518,
+          "micro": 150722,
+          "small": 2940,
+          "medium": 269,
+          "total": 153931
+        },
+        "SANGAREDDY": {
+          "lg_dt_code": 691,
+          "micro": 38708,
+          "small": 549,
+          "medium": 54,
+          "total": 39311
+        },
+        "VIKARABAD": {
+          "lg_dt_code": 698,
+          "micro": 21273,
+          "small": 118,
+          "medium": 2,
+          "total": 21393
+        },
+        "WANAPARTHY": {
+          "lg_dt_code": 693,
+          "micro": 14263,
+          "small": 76,
+          "medium": 0,
+          "total": 14339
+        },
+        "Warangal": {
+          "lg_dt_code": 522,
+          "micro": 30685,
+          "small": 174,
+          "medium": 12,
+          "total": 30871
+        },
+        "ADILABAD": {
+          "lg_dt_code": 501,
+          "micro": 21533,
+          "small": 154,
+          "medium": 8,
+          "total": 21695
+        },
+        "KARIMNAGAR": {
+          "lg_dt_code": 508,
+          "micro": 49996,
+          "small": 454,
+          "medium": 17,
+          "total": 50467
+        },
+        "MAHABUBABAD": {
+          "lg_dt_code": 688,
+          "micro": 17556,
+          "small": 107,
+          "medium": 4,
+          "total": 17667
+        },
+        "RAJANNA SIRCILLA": {
+          "lg_dt_code": 683,
+          "micro": 19181,
+          "small": 51,
+          "medium": 1,
+          "total": 19233
+        },
+        "Mulugu": {
+          "lg_dt_code": 720,
+          "micro": 4622,
+          "small": 32,
+          "medium": 1,
+          "total": 4655
+        },
+        "NIZAMABAD": {
+          "lg_dt_code": 516,
+          "micro": 54723,
+          "small": 380,
+          "medium": 22,
+          "total": 55125
+        },
+        "SIDDIPET": {
+          "lg_dt_code": 692,
+          "micro": 33767,
+          "small": 266,
+          "medium": 10,
+          "total": 34043
+        },
+        "HYDERABAD": {
+          "lg_dt_code": 507,
+          "micro": 222825,
+          "small": 7521,
+          "medium": 972,
+          "total": 231318
+        },
+        "Jagitial": {
+          "lg_dt_code": 681,
+          "micro": 27120,
+          "small": 131,
+          "medium": 3,
+          "total": 27254
+        },
+        "JAYASHANKAR BHUPALAPALLY": {
+          "lg_dt_code": 687,
+          "micro": 8458,
+          "small": 47,
+          "medium": 2,
+          "total": 8507
+        },
+        "JOGULAMBA GADWAL": {
+          "lg_dt_code": 695,
+          "micro": 11845,
+          "small": 89,
+          "medium": 1,
+          "total": 11935
+        },
+        "MEDAK": {
+          "lg_dt_code": 513,
+          "micro": 21694,
+          "small": 263,
+          "medium": 16,
+          "total": 21973
+        },
+        "NAGARKURNOOL": {
+          "lg_dt_code": 694,
+          "micro": 17466,
+          "small": 118,
+          "medium": 2,
+          "total": 17586
+        },
+        "Narayanpet": {
+          "lg_dt_code": 721,
+          "micro": 8227,
+          "small": 36,
+          "medium": 1,
+          "total": 8264
+        },
+        "Nirmal": {
+          "lg_dt_code": 680,
+          "micro": 21946,
+          "small": 123,
+          "medium": 5,
+          "total": 22074
+        },
+        "PEDDAPALLI": {
+          "lg_dt_code": 682,
+          "micro": 22713,
+          "small": 177,
+          "medium": 3,
+          "total": 22893
+        },
+        "SURYAPET": {
+          "lg_dt_code": 696,
+          "micro": 33810,
+          "small": 257,
+          "medium": 7,
+          "total": 34074
+        },
+        "Hanumakonda": {
+          "lg_dt_code": 686,
+          "micro": 34706,
+          "small": 505,
+          "medium": 23,
+          "total": 35234
+        },
+        "MAHABUBNAGAR": {
+          "lg_dt_code": 512,
+          "micro": 34227,
+          "small": 284,
+          "medium": 16,
+          "total": 34527
+        },
+        "MANCHERIAL": {
+          "lg_dt_code": 684,
+          "micro": 26962,
+          "small": 130,
+          "medium": 4,
+          "total": 27096
+        },
+        "MEDCHAL MALKAJGIRI": {
+          "lg_dt_code": 700,
+          "micro": 123731,
+          "small": 2783,
+          "medium": 184,
+          "total": 126698
+        },
+        "NALGONDA": {
+          "lg_dt_code": 514,
+          "micro": 60350,
+          "small": 470,
+          "medium": 37,
+          "total": 60857
+        },
+        "YADADRI BHUVANAGIRI": {
+          "lg_dt_code": 697,
+          "micro": 24757,
+          "small": 168,
+          "medium": 9,
+          "total": 24934
+        }
+      }
+    },
+    "HARYANA": {
+      "state_id": 6,
+      "micro": 1088698,
+      "small": 22316,
+      "medium": 1689,
+      "total": 1112703,
+      "districts": {
+        "JHAJJAR": {
+          "lg_dt_code": 64,
+          "micro": 28687,
+          "small": 850,
+          "medium": 37,
+          "total": 29574
+        },
+        "JIND": {
+          "lg_dt_code": 65,
+          "micro": 43811,
+          "small": 579,
+          "medium": 25,
+          "total": 44415
+        },
+        "PALWAL": {
+          "lg_dt_code": 619,
+          "micro": 27797,
+          "small": 376,
+          "medium": 23,
+          "total": 28196
+        },
+        "REWARI": {
+          "lg_dt_code": 72,
+          "micro": 28645,
+          "small": 603,
+          "medium": 41,
+          "total": 29289
+        },
+        "SIRSA": {
+          "lg_dt_code": 74,
+          "micro": 48149,
+          "small": 536,
+          "medium": 40,
+          "total": 48725
+        },
+        "FATEHABAD": {
+          "lg_dt_code": 61,
+          "micro": 34258,
+          "small": 449,
+          "medium": 28,
+          "total": 34735
+        },
+        "PANCHKULA": {
+          "lg_dt_code": 70,
+          "micro": 28063,
+          "small": 662,
+          "medium": 43,
+          "total": 28768
+        },
+        "ROHTAK": {
+          "lg_dt_code": 73,
+          "micro": 36765,
+          "small": 693,
+          "medium": 59,
+          "total": 37517
+        },
+        "YAMUNANAGAR": {
+          "lg_dt_code": 76,
+          "micro": 54792,
+          "small": 854,
+          "medium": 28,
+          "total": 55674
+        },
+        "HISAR": {
+          "lg_dt_code": 63,
+          "micro": 65884,
+          "small": 1101,
+          "medium": 89,
+          "total": 67074
+        },
+        "KURUKSHETRA": {
+          "lg_dt_code": 68,
+          "micro": 53153,
+          "small": 499,
+          "medium": 21,
+          "total": 53673
+        },
+        "BHIWANI": {
+          "lg_dt_code": 59,
+          "micro": 37867,
+          "small": 546,
+          "medium": 28,
+          "total": 38441
+        },
+        "GURUGRAM": {
+          "lg_dt_code": 62,
+          "micro": 133466,
+          "small": 4512,
+          "medium": 536,
+          "total": 138514
+        },
+        "KARNAL": {
+          "lg_dt_code": 67,
+          "micro": 81377,
+          "small": 1407,
+          "medium": 124,
+          "total": 82908
+        },
+        "MAHENDRAGARH": {
+          "lg_dt_code": 69,
+          "micro": 24699,
+          "small": 294,
+          "medium": 13,
+          "total": 25006
+        },
+        "NUH": {
+          "lg_dt_code": 604,
+          "micro": 21256,
+          "small": 254,
+          "medium": 6,
+          "total": 21516
+        },
+        "PANIPAT": {
+          "lg_dt_code": 71,
+          "micro": 67276,
+          "small": 2020,
+          "medium": 84,
+          "total": 69380
+        },
+        "AMBALA": {
+          "lg_dt_code": 58,
+          "micro": 52211,
+          "small": 731,
+          "medium": 45,
+          "total": 52987
+        },
+        "CHARKI DADRI": {
+          "lg_dt_code": 701,
+          "micro": 8463,
+          "small": 112,
+          "medium": 6,
+          "total": 8581
+        },
+        "FARIDABAD": {
+          "lg_dt_code": 60,
+          "micro": 114187,
+          "small": 3203,
+          "medium": 257,
+          "total": 117647
+        },
+        "KAITHAL": {
+          "lg_dt_code": 66,
+          "micro": 46459,
+          "small": 546,
+          "medium": 34,
+          "total": 47039
+        },
+        "SONIPAT": {
+          "lg_dt_code": 75,
+          "micro": 51433,
+          "small": 1489,
+          "medium": 122,
+          "total": 53044
+        }
+      }
+    },
+    "ODISHA": {
+      "state_id": 21,
+      "micro": 1029104,
+      "small": 9675,
+      "medium": 573,
+      "total": 1039352,
+      "districts": {
+        "BALANGIR": {
+          "lg_dt_code": 345,
+          "micro": 30934,
+          "small": 270,
+          "medium": 14,
+          "total": 31218
+        },
+        "BHADRAK": {
+          "lg_dt_code": 348,
+          "micro": 42314,
+          "small": 198,
+          "medium": 8,
+          "total": 42520
+        },
+        "GANJAM": {
+          "lg_dt_code": 354,
+          "micro": 81589,
+          "small": 663,
+          "medium": 15,
+          "total": 82267
+        },
+        "JHARSUGUDA": {
+          "lg_dt_code": 357,
+          "micro": 17331,
+          "small": 304,
+          "medium": 16,
+          "total": 17651
+        },
+        "KANDHAMAL": {
+          "lg_dt_code": 359,
+          "micro": 12360,
+          "small": 42,
+          "medium": 3,
+          "total": 12405
+        },
+        "NAYAGARH": {
+          "lg_dt_code": 367,
+          "micro": 23975,
+          "small": 107,
+          "medium": 6,
+          "total": 24088
+        },
+        "NUAPADA": {
+          "lg_dt_code": 368,
+          "micro": 11087,
+          "small": 70,
+          "medium": 0,
+          "total": 11157
+        },
+        "SONEPUR": {
+          "lg_dt_code": 372,
+          "micro": 12665,
+          "small": 80,
+          "medium": 2,
+          "total": 12747
+        },
+        "ANGUL": {
+          "lg_dt_code": 344,
+          "micro": 34892,
+          "small": 386,
+          "medium": 20,
+          "total": 35298
+        },
+        "BALESHWAR": {
+          "lg_dt_code": 346,
+          "micro": 63302,
+          "small": 465,
+          "medium": 12,
+          "total": 63779
+        },
+        "BOUDH": {
+          "lg_dt_code": 349,
+          "micro": 7602,
+          "small": 46,
+          "medium": 0,
+          "total": 7648
+        },
+        "DEOGARH": {
+          "lg_dt_code": 351,
+          "micro": 6979,
+          "small": 20,
+          "medium": 1,
+          "total": 7000
+        },
+        "KALAHANDI": {
+          "lg_dt_code": 358,
+          "micro": 25333,
+          "small": 216,
+          "medium": 7,
+          "total": 25556
+        },
+        "KENDRAPARA": {
+          "lg_dt_code": 360,
+          "micro": 35616,
+          "small": 135,
+          "medium": 3,
+          "total": 35754
+        },
+        "MALKANGIRI": {
+          "lg_dt_code": 364,
+          "micro": 11080,
+          "small": 62,
+          "medium": 0,
+          "total": 11142
+        },
+        "MAYURBHANJ": {
+          "lg_dt_code": 365,
+          "micro": 41197,
+          "small": 261,
+          "medium": 3,
+          "total": 41461
+        },
+        "GAJAPATI": {
+          "lg_dt_code": 353,
+          "micro": 8983,
+          "small": 41,
+          "medium": 1,
+          "total": 9025
+        },
+        "KENDUJHAR": {
+          "lg_dt_code": 361,
+          "micro": 39761,
+          "small": 439,
+          "medium": 53,
+          "total": 40253
+        },
+        "KORAPUT": {
+          "lg_dt_code": 363,
+          "micro": 24733,
+          "small": 203,
+          "medium": 3,
+          "total": 24939
+        },
+        "NABARANGPUR": {
+          "lg_dt_code": 366,
+          "micro": 13323,
+          "small": 139,
+          "medium": 8,
+          "total": 13470
+        },
+        "PURI": {
+          "lg_dt_code": 369,
+          "micro": 57355,
+          "small": 235,
+          "medium": 5,
+          "total": 57595
+        },
+        "SAMBALPUR": {
+          "lg_dt_code": 371,
+          "micro": 26993,
+          "small": 372,
+          "medium": 16,
+          "total": 27381
+        },
+        "BARGARH": {
+          "lg_dt_code": 347,
+          "micro": 30501,
+          "small": 245,
+          "medium": 14,
+          "total": 30760
+        },
+        "DHENKANAL": {
+          "lg_dt_code": 352,
+          "micro": 30298,
+          "small": 179,
+          "medium": 3,
+          "total": 30480
+        },
+        "JAGATSINGHPUR": {
+          "lg_dt_code": 355,
+          "micro": 31900,
+          "small": 190,
+          "medium": 4,
+          "total": 32094
+        },
+        "JAJAPUR": {
+          "lg_dt_code": 356,
+          "micro": 43516,
+          "small": 452,
+          "medium": 19,
+          "total": 43987
+        },
+        "RAYAGADA": {
+          "lg_dt_code": 370,
+          "micro": 15419,
+          "small": 111,
+          "medium": 1,
+          "total": 15531
+        },
+        "SUNDARGARH": {
+          "lg_dt_code": 373,
+          "micro": 46560,
+          "small": 854,
+          "medium": 103,
+          "total": 47517
+        },
+        "CUTTACK": {
+          "lg_dt_code": 350,
+          "micro": 85810,
+          "small": 1032,
+          "medium": 65,
+          "total": 86907
+        },
+        "KHORDHA": {
+          "lg_dt_code": 362,
+          "micro": 115696,
+          "small": 1858,
+          "medium": 168,
+          "total": 117722
+        }
+      }
+    },
+    "KERALA": {
+      "state_id": 32,
+      "micro": 836419,
+      "small": 12486,
+      "medium": 726,
+      "total": 849631,
+      "districts": {
+        "KOTTAYAM": {
+          "lg_dt_code": 560,
+          "micro": 45186,
+          "small": 802,
+          "medium": 43,
+          "total": 46031
+        },
+        "ALAPPUZHA": {
+          "lg_dt_code": 554,
+          "micro": 48764,
+          "small": 567,
+          "medium": 18,
+          "total": 49349
+        },
+        "ERNAKULAM": {
+          "lg_dt_code": 555,
+          "micro": 113343,
+          "small": 3147,
+          "medium": 231,
+          "total": 116721
+        },
+        "KASARAGOD": {
+          "lg_dt_code": 558,
+          "micro": 29398,
+          "small": 291,
+          "medium": 12,
+          "total": 29701
+        },
+        "KOLLAM": {
+          "lg_dt_code": 559,
+          "micro": 56620,
+          "small": 871,
+          "medium": 29,
+          "total": 57520
+        },
+        "KOZHIKODE": {
+          "lg_dt_code": 561,
+          "micro": 81150,
+          "small": 1037,
+          "medium": 85,
+          "total": 82272
+        },
+        "IDUKKI": {
+          "lg_dt_code": 556,
+          "micro": 27378,
+          "small": 394,
+          "medium": 19,
+          "total": 27791
+        },
+        "THIRUVANANTHAPURAM": {
+          "lg_dt_code": 565,
+          "micro": 101944,
+          "small": 1069,
+          "medium": 47,
+          "total": 103060
+        },
+        "PATHANAMTHIPTA": {
+          "lg_dt_code": 564,
+          "micro": 27730,
+          "small": 298,
+          "medium": 13,
+          "total": 28041
+        },
+        "KANNUR": {
+          "lg_dt_code": 557,
+          "micro": 60412,
+          "small": 695,
+          "medium": 37,
+          "total": 61144
+        },
+        "MALAPPURAM": {
+          "lg_dt_code": 562,
+          "micro": 72769,
+          "small": 1046,
+          "medium": 40,
+          "total": 73855
+        },
+        "PALAKKAD": {
+          "lg_dt_code": 563,
+          "micro": 68147,
+          "small": 812,
+          "medium": 41,
+          "total": 69000
+        },
+        "THRISSUR": {
+          "lg_dt_code": 566,
+          "micro": 80862,
+          "small": 1197,
+          "medium": 102,
+          "total": 82161
+        },
+        "WAYANAD": {
+          "lg_dt_code": 567,
+          "micro": 22716,
+          "small": 260,
+          "medium": 9,
+          "total": 22985
+        }
+      }
+    },
+    "DELHI": {
+      "state_id": 7,
+      "micro": 802299,
+      "small": 27367,
+      "medium": 2614,
+      "total": 832280,
+      "districts": {
+        "EAST": {
+          "lg_dt_code": 78,
+          "micro": 86102,
+          "small": 2624,
+          "medium": 194,
+          "total": 88920
+        },
+        "NORTH EAST": {
+          "lg_dt_code": 81,
+          "micro": 58255,
+          "small": 899,
+          "medium": 63,
+          "total": 59217
+        },
+        "SOUTH": {
+          "lg_dt_code": 83,
+          "micro": 91989,
+          "small": 3447,
+          "medium": 436,
+          "total": 95872
+        },
+        "SOUTH EAST": {
+          "lg_dt_code": 670,
+          "micro": 32137,
+          "small": 771,
+          "medium": 78,
+          "total": 32986
+        },
+        "CENTRAL": {
+          "lg_dt_code": 77,
+          "micro": 56284,
+          "small": 3558,
+          "medium": 359,
+          "total": 60201
+        },
+        "SHAHDARA": {
+          "lg_dt_code": 671,
+          "micro": 15836,
+          "small": 356,
+          "medium": 24,
+          "total": 16216
+        },
+        "NEW DELHI": {
+          "lg_dt_code": 79,
+          "micro": 56640,
+          "small": 2280,
+          "medium": 295,
+          "total": 59215
+        },
+        "SOUTH WEST": {
+          "lg_dt_code": 84,
+          "micro": 86202,
+          "small": 2365,
+          "medium": 237,
+          "total": 88804
+        },
+        "WEST": {
+          "lg_dt_code": 85,
+          "micro": 115332,
+          "small": 3081,
+          "medium": 240,
+          "total": 118653
+        },
+        "NORTH": {
+          "lg_dt_code": 80,
+          "micro": 53848,
+          "small": 2694,
+          "medium": 209,
+          "total": 56751
+        },
+        "NORTH WEST": {
+          "lg_dt_code": 82,
+          "micro": 149674,
+          "small": 5292,
+          "medium": 479,
+          "total": 155445
+        }
+      }
+    },
+    "ASSAM": {
+      "state_id": 18,
+      "micro": 754301,
+      "small": 6425,
+      "medium": 508,
+      "total": 761234,
+      "districts": {
+        "Biswanath": {
+          "lg_dt_code": 705,
+          "micro": 15275,
+          "small": 71,
+          "medium": 2,
+          "total": 15348
+        },
+        "BONGAIGAON": {
+          "lg_dt_code": 281,
+          "micro": 15488,
+          "small": 132,
+          "medium": 8,
+          "total": 15628
+        },
+        "CACHAR": {
+          "lg_dt_code": 282,
+          "micro": 50671,
+          "small": 305,
+          "medium": 17,
+          "total": 50993
+        },
+        "DARRANG": {
+          "lg_dt_code": 283,
+          "micro": 26135,
+          "small": 153,
+          "medium": 4,
+          "total": 26292
+        },
+        "DHEMAJI": {
+          "lg_dt_code": 284,
+          "micro": 16523,
+          "small": 76,
+          "medium": 0,
+          "total": 16599
+        },
+        "KAMRUP": {
+          "lg_dt_code": 291,
+          "micro": 47406,
+          "small": 397,
+          "medium": 30,
+          "total": 47833
+        },
+        "KARBI-ANGELONG": {
+          "lg_dt_code": 292,
+          "micro": 10165,
+          "small": 67,
+          "medium": 3,
+          "total": 10235
+        },
+        "KARIMGANJ": {
+          "lg_dt_code": 293,
+          "micro": 20874,
+          "small": 135,
+          "medium": 4,
+          "total": 21013
+        },
+        "SOUTH SALMARA MANCACHAR": {
+          "lg_dt_code": 707,
+          "micro": 4391,
+          "small": 25,
+          "medium": 0,
+          "total": 4416
+        },
+        "BAKSA": {
+          "lg_dt_code": 616,
+          "micro": 13076,
+          "small": 35,
+          "medium": 4,
+          "total": 13115
+        },
+        "CHIRANG": {
+          "lg_dt_code": 612,
+          "micro": 8939,
+          "small": 54,
+          "medium": 4,
+          "total": 8997
+        },
+        "DIBRUGARH": {
+          "lg_dt_code": 286,
+          "micro": 32976,
+          "small": 310,
+          "medium": 9,
+          "total": 33295
+        },
+        "LAKHIMPUR": {
+          "lg_dt_code": 295,
+          "micro": 35685,
+          "small": 144,
+          "medium": 11,
+          "total": 35840
+        },
+        "NAGAON": {
+          "lg_dt_code": 297,
+          "micro": 39802,
+          "small": 317,
+          "medium": 16,
+          "total": 40135
+        },
+        "NALBARI": {
+          "lg_dt_code": 298,
+          "micro": 28759,
+          "small": 90,
+          "medium": 5,
+          "total": 28854
+        },
+        "UDALGURI": {
+          "lg_dt_code": 617,
+          "micro": 14671,
+          "small": 59,
+          "medium": 0,
+          "total": 14730
+        },
+        "WEST KARBI ANGLONG": {
+          "lg_dt_code": 710,
+          "micro": 3052,
+          "small": 19,
+          "medium": 103,
+          "total": 3174
+        },
+        "BARPETA": {
+          "lg_dt_code": 280,
+          "micro": 35827,
+          "small": 187,
+          "medium": 19,
+          "total": 36033
+        },
+        "JORHAT": {
+          "lg_dt_code": 290,
+          "micro": 24633,
+          "small": 272,
+          "medium": 21,
+          "total": 24926
+        },
+        "BAJALI": {
+          "lg_dt_code": 739,
+          "micro": 3288,
+          "small": 11,
+          "medium": 2,
+          "total": 3301
+        },
+        "CHARAIDEO": {
+          "lg_dt_code": 708,
+          "micro": 8746,
+          "small": 39,
+          "medium": 4,
+          "total": 8789
+        },
+        "DIMA HASAO": {
+          "lg_dt_code": 299,
+          "micro": 3433,
+          "small": 21,
+          "medium": 0,
+          "total": 3454
+        },
+        "GOALPARA": {
+          "lg_dt_code": 287,
+          "micro": 19460,
+          "small": 124,
+          "medium": 3,
+          "total": 19587
+        },
+        "HAILAKANDI": {
+          "lg_dt_code": 289,
+          "micro": 14575,
+          "small": 45,
+          "medium": 2,
+          "total": 14622
+        },
+        "MARIGAON": {
+          "lg_dt_code": 296,
+          "micro": 19625,
+          "small": 73,
+          "medium": 4,
+          "total": 19702
+        },
+        "SIVASAGAR": {
+          "lg_dt_code": 300,
+          "micro": 21799,
+          "small": 163,
+          "medium": 6,
+          "total": 21968
+        },
+        "TINSUKIA": {
+          "lg_dt_code": 302,
+          "micro": 32647,
+          "small": 343,
+          "medium": 11,
+          "total": 33001
+        },
+        "DHUBRI": {
+          "lg_dt_code": 285,
+          "micro": 26780,
+          "small": 147,
+          "medium": 6,
+          "total": 26933
+        },
+        "GOLAGHAT": {
+          "lg_dt_code": 288,
+          "micro": 24925,
+          "small": 156,
+          "medium": 3,
+          "total": 25084
+        },
+        "HOJAI": {
+          "lg_dt_code": 709,
+          "micro": 17541,
+          "small": 97,
+          "medium": 3,
+          "total": 17641
+        },
+        "KAMRUP METRO": {
+          "lg_dt_code": 618,
+          "micro": 62911,
+          "small": 2048,
+          "medium": 183,
+          "total": 65142
+        },
+        "KOKRAJHAR": {
+          "lg_dt_code": 294,
+          "micro": 18346,
+          "small": 94,
+          "medium": 8,
+          "total": 18448
+        },
+        "MAJULI": {
+          "lg_dt_code": 706,
+          "micro": 3651,
+          "small": 5,
+          "medium": 0,
+          "total": 3656
+        },
+        "SONITPUR": {
+          "lg_dt_code": 301,
+          "micro": 29288,
+          "small": 204,
+          "medium": 13,
+          "total": 29505
+        },
+        "TAMULPUR": {
+          "lg_dt_code": 756,
+          "micro": 2938,
+          "small": 7,
+          "medium": 0,
+          "total": 2945
+        }
+      }
+    },
+    "JHARKHAND": {
+      "state_id": 20,
+      "micro": 592096,
+      "small": 5705,
+      "medium": 337,
+      "total": 598138,
+      "districts": {
+        "PALAMU": {
+          "lg_dt_code": 338,
+          "micro": 20783,
+          "small": 177,
+          "medium": 8,
+          "total": 20968
+        },
+        "WEST SINGHBHUM": {
+          "lg_dt_code": 343,
+          "micro": 16978,
+          "small": 114,
+          "medium": 5,
+          "total": 17097
+        },
+        "DEOGHAR": {
+          "lg_dt_code": 324,
+          "micro": 25333,
+          "small": 197,
+          "medium": 15,
+          "total": 25545
+        },
+        "DHANBAD": {
+          "lg_dt_code": 325,
+          "micro": 62050,
+          "small": 707,
+          "medium": 33,
+          "total": 62790
+        },
+        "GIRIDIH": {
+          "lg_dt_code": 329,
+          "micro": 37568,
+          "small": 225,
+          "medium": 11,
+          "total": 37804
+        },
+        "KHUNTI": {
+          "lg_dt_code": 606,
+          "micro": 5619,
+          "small": 25,
+          "medium": 0,
+          "total": 5644
+        },
+        "RAMGARH": {
+          "lg_dt_code": 607,
+          "micro": 24269,
+          "small": 201,
+          "medium": 16,
+          "total": 24486
+        },
+        "RANCHI": {
+          "lg_dt_code": 339,
+          "micro": 97985,
+          "small": 1336,
+          "medium": 92,
+          "total": 99413
+        },
+        "BOKARO": {
+          "lg_dt_code": 322,
+          "micro": 46898,
+          "small": 389,
+          "medium": 27,
+          "total": 47314
+        },
+        "DUMKA": {
+          "lg_dt_code": 326,
+          "micro": 14875,
+          "small": 119,
+          "medium": 3,
+          "total": 14997
+        },
+        "GODDA": {
+          "lg_dt_code": 330,
+          "micro": 14313,
+          "small": 72,
+          "medium": 1,
+          "total": 14386
+        },
+        "HAZARIBAG": {
+          "lg_dt_code": 332,
+          "micro": 42180,
+          "small": 252,
+          "medium": 13,
+          "total": 42445
+        },
+        "KODERMA": {
+          "lg_dt_code": 334,
+          "micro": 16815,
+          "small": 102,
+          "medium": 10,
+          "total": 16927
+        },
+        "LATEHAR": {
+          "lg_dt_code": 335,
+          "micro": 8001,
+          "small": 46,
+          "medium": 3,
+          "total": 8050
+        },
+        "LOHARDAGA": {
+          "lg_dt_code": 336,
+          "micro": 7993,
+          "small": 44,
+          "medium": 2,
+          "total": 8039
+        },
+        "PAKUR": {
+          "lg_dt_code": 337,
+          "micro": 8103,
+          "small": 73,
+          "medium": 3,
+          "total": 8179
+        },
+        "SERAIKELA-KHARSAWAN": {
+          "lg_dt_code": 341,
+          "micro": 19452,
+          "small": 361,
+          "medium": 40,
+          "total": 19853
+        },
+        "SIMDEGA": {
+          "lg_dt_code": 342,
+          "micro": 5180,
+          "small": 28,
+          "medium": 0,
+          "total": 5208
+        },
+        "EAST SINGHBHUM": {
+          "lg_dt_code": 327,
+          "micro": 61322,
+          "small": 904,
+          "medium": 50,
+          "total": 62276
+        },
+        "GUMLA": {
+          "lg_dt_code": 331,
+          "micro": 8475,
+          "small": 52,
+          "medium": 1,
+          "total": 8528
+        },
+        "CHATRA": {
+          "lg_dt_code": 323,
+          "micro": 15420,
+          "small": 69,
+          "medium": 0,
+          "total": 15489
+        },
+        "GARHWA": {
+          "lg_dt_code": 328,
+          "micro": 13200,
+          "small": 85,
+          "medium": 0,
+          "total": 13285
+        },
+        "JAMTARA": {
+          "lg_dt_code": 333,
+          "micro": 7883,
+          "small": 30,
+          "medium": 2,
+          "total": 7915
+        },
+        "SAHEBGANJ": {
+          "lg_dt_code": 340,
+          "micro": 11401,
+          "small": 97,
+          "medium": 2,
+          "total": 11500
+        }
+      }
+    },
+    "CHHATTISGARH": {
+      "state_id": 22,
+      "micro": 513359,
+      "small": 8124,
+      "medium": 677,
+      "total": 522160,
+      "districts": {
+        "BALOD": {
+          "lg_dt_code": 646,
+          "micro": 12697,
+          "small": 88,
+          "medium": 2,
+          "total": 12787
+        },
+        "BASTAR": {
+          "lg_dt_code": 374,
+          "micro": 13279,
+          "small": 156,
+          "medium": 5,
+          "total": 13440
+        },
+        "Gaurella Pendra Marwahi": {
+          "lg_dt_code": 734,
+          "micro": 3386,
+          "small": 27,
+          "medium": 0,
+          "total": 3413
+        },
+        "KORBA": {
+          "lg_dt_code": 383,
+          "micro": 23408,
+          "small": 351,
+          "medium": 32,
+          "total": 23791
+        },
+        "RAIPUR": {
+          "lg_dt_code": 387,
+          "micro": 99352,
+          "small": 3118,
+          "medium": 373,
+          "total": 102843
+        },
+        "SAKTI": {
+          "lg_dt_code": 762,
+          "micro": 4010,
+          "small": 18,
+          "medium": 0,
+          "total": 4028
+        },
+        "DHAMTARI": {
+          "lg_dt_code": 377,
+          "micro": 15070,
+          "small": 229,
+          "medium": 6,
+          "total": 15305
+        },
+        "JASHPUR": {
+          "lg_dt_code": 380,
+          "micro": 9151,
+          "small": 77,
+          "medium": 3,
+          "total": 9231
+        },
+        "KHAIRGARH CHHUIKHADAN GANDAI": {
+          "lg_dt_code": 759,
+          "micro": 3222,
+          "small": 7,
+          "medium": 0,
+          "total": 3229
+        },
+        "RAIGARH": {
+          "lg_dt_code": 386,
+          "micro": 24929,
+          "small": 495,
+          "medium": 60,
+          "total": 25484
+        },
+        "BEMETARA": {
+          "lg_dt_code": 650,
+          "micro": 10982,
+          "small": 79,
+          "medium": 3,
+          "total": 11064
+        },
+        "BILASPUR": {
+          "lg_dt_code": 375,
+          "micro": 47438,
+          "small": 756,
+          "medium": 55,
+          "total": 48249
+        },
+        "DURG": {
+          "lg_dt_code": 378,
+          "micro": 54698,
+          "small": 924,
+          "medium": 91,
+          "total": 55713
+        },
+        "GARIABAND": {
+          "lg_dt_code": 645,
+          "micro": 9418,
+          "small": 37,
+          "medium": 2,
+          "total": 9457
+        },
+        "KANKER": {
+          "lg_dt_code": 381,
+          "micro": 12032,
+          "small": 87,
+          "medium": 0,
+          "total": 12119
+        },
+        "KONDAGAON": {
+          "lg_dt_code": 643,
+          "micro": 7905,
+          "small": 66,
+          "medium": 2,
+          "total": 7973
+        },
+        "MAHASAMUND": {
+          "lg_dt_code": 385,
+          "micro": 18570,
+          "small": 178,
+          "medium": 2,
+          "total": 18750
+        },
+        "MOHLA MANPUR AMBAGARH CHOUKI": {
+          "lg_dt_code": 761,
+          "micro": 1615,
+          "small": 1,
+          "medium": 0,
+          "total": 1616
+        },
+        "RAJNANDAGAON": {
+          "lg_dt_code": 388,
+          "micro": 24764,
+          "small": 321,
+          "medium": 14,
+          "total": 25099
+        },
+        "SURAJPUR": {
+          "lg_dt_code": 648,
+          "micro": 8467,
+          "small": 84,
+          "medium": 3,
+          "total": 8554
+        },
+        "SURGUJA": {
+          "lg_dt_code": 389,
+          "micro": 15769,
+          "small": 217,
+          "medium": 8,
+          "total": 15994
+        },
+        "BALOD BAZAR": {
+          "lg_dt_code": 644,
+          "micro": 18103,
+          "small": 291,
+          "medium": 3,
+          "total": 18397
+        },
+        "DANTEWADA": {
+          "lg_dt_code": 376,
+          "micro": 3820,
+          "small": 32,
+          "medium": 0,
+          "total": 3852
+        },
+        "JANJGIR-CHAMPA": {
+          "lg_dt_code": 379,
+          "micro": 24377,
+          "small": 211,
+          "medium": 10,
+          "total": 24598
+        },
+        "KOREA": {
+          "lg_dt_code": 384,
+          "micro": 7618,
+          "small": 58,
+          "medium": 0,
+          "total": 7676
+        },
+        "MANENDRAGARH CHIRIMIRI BHARATPUR": {
+          "lg_dt_code": 760,
+          "micro": 3329,
+          "small": 11,
+          "medium": 0,
+          "total": 3340
+        },
+        "SARANGARH BILAIGARH": {
+          "lg_dt_code": 763,
+          "micro": 3677,
+          "small": 7,
+          "medium": 0,
+          "total": 3684
+        },
+        "SUKMA": {
+          "lg_dt_code": 642,
+          "micro": 1796,
+          "small": 17,
+          "medium": 0,
+          "total": 1813
+        },
+        "BALRAMPUR": {
+          "lg_dt_code": 649,
+          "micro": 5916,
+          "small": 37,
+          "medium": 0,
+          "total": 5953
+        },
+        "BIJAPUR": {
+          "lg_dt_code": 636,
+          "micro": 2198,
+          "small": 8,
+          "medium": 1,
+          "total": 2207
+        },
+        "KABIRDHAM": {
+          "lg_dt_code": 382,
+          "micro": 11606,
+          "small": 83,
+          "medium": 1,
+          "total": 11690
+        },
+        "MUNGELI": {
+          "lg_dt_code": 647,
+          "micro": 8870,
+          "small": 43,
+          "medium": 1,
+          "total": 8914
+        },
+        "NARAYANPUR": {
+          "lg_dt_code": 637,
+          "micro": 1887,
+          "small": 10,
+          "medium": 0,
+          "total": 1897
+        }
+      }
+    },
+    "JAMMU AND KASHMIR": {
+      "state_id": 1,
+      "micro": 503930,
+      "small": 3141,
+      "medium": 198,
+      "total": 507269,
+      "districts": {
+        "ANANTNAG": {
+          "lg_dt_code": 1,
+          "micro": 45995,
+          "small": 204,
+          "medium": 22,
+          "total": 46221
+        },
+        "POONCH": {
+          "lg_dt_code": 10,
+          "micro": 9861,
+          "small": 28,
+          "medium": 0,
+          "total": 9889
+        },
+        "REASI": {
+          "lg_dt_code": 627,
+          "micro": 8552,
+          "small": 50,
+          "medium": 1,
+          "total": 8603
+        },
+        "SHOPIAN": {
+          "lg_dt_code": 625,
+          "micro": 11989,
+          "small": 71,
+          "medium": 1,
+          "total": 12061
+        },
+        "GANDERBAL": {
+          "lg_dt_code": 626,
+          "micro": 22390,
+          "small": 35,
+          "medium": 1,
+          "total": 22426
+        },
+        "KISHTWAR": {
+          "lg_dt_code": 620,
+          "micro": 7487,
+          "small": 22,
+          "medium": 0,
+          "total": 7509
+        },
+        "SRINAGAR": {
+          "lg_dt_code": 13,
+          "micro": 75274,
+          "small": 616,
+          "medium": 34,
+          "total": 75924
+        },
+        "KULGAM": {
+          "lg_dt_code": 622,
+          "micro": 16979,
+          "small": 48,
+          "medium": 1,
+          "total": 17028
+        },
+        "BANDIPORA": {
+          "lg_dt_code": 623,
+          "micro": 15308,
+          "small": 17,
+          "medium": 5,
+          "total": 15330
+        },
+        "BUDGAM": {
+          "lg_dt_code": 2,
+          "micro": 42366,
+          "small": 105,
+          "medium": 1,
+          "total": 42472
+        },
+        "JAMMU": {
+          "lg_dt_code": 5,
+          "micro": 67098,
+          "small": 961,
+          "medium": 64,
+          "total": 68123
+        },
+        "RAMBAN": {
+          "lg_dt_code": 621,
+          "micro": 9605,
+          "small": 25,
+          "medium": 1,
+          "total": 9631
+        },
+        "SAMBA": {
+          "lg_dt_code": 624,
+          "micro": 12964,
+          "small": 192,
+          "medium": 23,
+          "total": 13179
+        },
+        "BARAMULLA": {
+          "lg_dt_code": 3,
+          "micro": 41636,
+          "small": 153,
+          "medium": 4,
+          "total": 41793
+        },
+        "DODA": {
+          "lg_dt_code": 4,
+          "micro": 13426,
+          "small": 25,
+          "medium": 1,
+          "total": 13452
+        },
+        "KATHUA": {
+          "lg_dt_code": 7,
+          "micro": 21443,
+          "small": 174,
+          "medium": 15,
+          "total": 21632
+        },
+        "KUPWARA": {
+          "lg_dt_code": 8,
+          "micro": 23537,
+          "small": 52,
+          "medium": 3,
+          "total": 23592
+        },
+        "PULWAMA": {
+          "lg_dt_code": 11,
+          "micro": 30542,
+          "small": 220,
+          "medium": 16,
+          "total": 30778
+        },
+        "RAJOURI": {
+          "lg_dt_code": 12,
+          "micro": 13276,
+          "small": 64,
+          "medium": 2,
+          "total": 13342
+        },
+        "UDHAMPUR": {
+          "lg_dt_code": 14,
+          "micro": 14202,
+          "small": 79,
+          "medium": 3,
+          "total": 14284
+        }
+      }
+    },
+    "UTTARAKHAND": {
+      "state_id": 5,
+      "micro": 341147,
+      "small": 3898,
+      "medium": 256,
+      "total": 345301,
+      "districts": {
+        "BAGESHWAR": {
+          "lg_dt_code": 46,
+          "micro": 4786,
+          "small": 7,
+          "medium": 1,
+          "total": 4794
+        },
+        "CHAMOLI": {
+          "lg_dt_code": 47,
+          "micro": 9420,
+          "small": 17,
+          "medium": 0,
+          "total": 9437
+        },
+        "CHAMPAWAT": {
+          "lg_dt_code": 48,
+          "micro": 6007,
+          "small": 31,
+          "medium": 0,
+          "total": 6038
+        },
+        "DEHRADUN": {
+          "lg_dt_code": 49,
+          "micro": 97276,
+          "small": 1016,
+          "medium": 62,
+          "total": 98354
+        },
+        "HARIDWAR": {
+          "lg_dt_code": 50,
+          "micro": 63939,
+          "small": 953,
+          "medium": 89,
+          "total": 64981
+        },
+        "TEHRI GARHWAL": {
+          "lg_dt_code": 55,
+          "micro": 11706,
+          "small": 66,
+          "medium": 6,
+          "total": 11778
+        },
+        "ALMORA": {
+          "lg_dt_code": 45,
+          "micro": 12114,
+          "small": 34,
+          "medium": 2,
+          "total": 12150
+        },
+        "NAINITAL": {
+          "lg_dt_code": 51,
+          "micro": 34343,
+          "small": 452,
+          "medium": 16,
+          "total": 34811
+        },
+        "PAURI GARHWAL": {
+          "lg_dt_code": 52,
+          "micro": 12862,
+          "small": 73,
+          "medium": 8,
+          "total": 12943
+        },
+        "PITHORAGARH": {
+          "lg_dt_code": 53,
+          "micro": 9822,
+          "small": 37,
+          "medium": 1,
+          "total": 9860
+        },
+        "RUDRA PRAYAG": {
+          "lg_dt_code": 54,
+          "micro": 5628,
+          "small": 13,
+          "medium": 0,
+          "total": 5641
+        },
+        "UDHAM SINGH NAGAR": {
+          "lg_dt_code": 56,
+          "micro": 65622,
+          "small": 1182,
+          "medium": 70,
+          "total": 66874
+        },
+        "UTTARKASHI": {
+          "lg_dt_code": 57,
+          "micro": 7622,
+          "small": 17,
+          "medium": 1,
+          "total": 7640
+        }
+      }
+    },
+    "HIMACHAL PRADESH": {
+      "state_id": 2,
+      "micro": 210077,
+      "small": 2471,
+      "medium": 205,
+      "total": 212753,
+      "districts": {
+        "BILASPUR": {
+          "lg_dt_code": 15,
+          "micro": 10708,
+          "small": 71,
+          "medium": 4,
+          "total": 10783
+        },
+        "KINNAUR": {
+          "lg_dt_code": 19,
+          "micro": 3115,
+          "small": 10,
+          "medium": 0,
+          "total": 3125
+        },
+        "MANDI": {
+          "lg_dt_code": 22,
+          "micro": 25608,
+          "small": 175,
+          "medium": 9,
+          "total": 25792
+        },
+        "SHIMLA": {
+          "lg_dt_code": 23,
+          "micro": 28015,
+          "small": 247,
+          "medium": 5,
+          "total": 28267
+        },
+        "SIRMAUR": {
+          "lg_dt_code": 24,
+          "micro": 14227,
+          "small": 303,
+          "medium": 51,
+          "total": 14581
+        },
+        "UNA": {
+          "lg_dt_code": 26,
+          "micro": 15119,
+          "small": 190,
+          "medium": 9,
+          "total": 15318
+        },
+        "CHAMBA": {
+          "lg_dt_code": 16,
+          "micro": 9583,
+          "small": 41,
+          "medium": 2,
+          "total": 9626
+        },
+        "LAHUL AND SPITI": {
+          "lg_dt_code": 21,
+          "micro": 950,
+          "small": 2,
+          "medium": 0,
+          "total": 952
+        },
+        "HAMIRPUR": {
+          "lg_dt_code": 17,
+          "micro": 12844,
+          "small": 91,
+          "medium": 2,
+          "total": 12937
+        },
+        "KANGRA": {
+          "lg_dt_code": 18,
+          "micro": 34997,
+          "small": 338,
+          "medium": 11,
+          "total": 35346
+        },
+        "KULLU": {
+          "lg_dt_code": 20,
+          "micro": 20884,
+          "small": 95,
+          "medium": 2,
+          "total": 20981
+        },
+        "SOLAN": {
+          "lg_dt_code": 25,
+          "micro": 34027,
+          "small": 908,
+          "medium": 110,
+          "total": 35045
+        }
+      }
+    },
+    "MANIPUR": {
+      "state_id": 14,
+      "micro": 93977,
+      "small": 399,
+      "medium": 14,
+      "total": 94390,
+      "districts": {
+        "KAKCHING": {
+          "lg_dt_code": 711,
+          "micro": 4585,
+          "small": 8,
+          "medium": 1,
+          "total": 4594
+        },
+        "SENAPATI": {
+          "lg_dt_code": 257,
+          "micro": 3833,
+          "small": 15,
+          "medium": 0,
+          "total": 3848
+        },
+        "IMPHAL WEST": {
+          "lg_dt_code": 256,
+          "micro": 27063,
+          "small": 190,
+          "medium": 6,
+          "total": 27259
+        },
+        "PHERZAWL": {
+          "lg_dt_code": 715,
+          "micro": 43,
+          "small": 0,
+          "medium": 0,
+          "total": 43
+        },
+        "THOUBAL": {
+          "lg_dt_code": 259,
+          "micro": 11747,
+          "small": 32,
+          "medium": 2,
+          "total": 11781
+        },
+        "UKHRUL": {
+          "lg_dt_code": 260,
+          "micro": 1946,
+          "small": 7,
+          "medium": 0,
+          "total": 1953
+        },
+        "BISHNUPUR": {
+          "lg_dt_code": 252,
+          "micro": 10514,
+          "small": 24,
+          "medium": 1,
+          "total": 10539
+        },
+        "CHANDEL": {
+          "lg_dt_code": 253,
+          "micro": 1488,
+          "small": 12,
+          "medium": 2,
+          "total": 1502
+        },
+        "CHURACHANDPUR": {
+          "lg_dt_code": 254,
+          "micro": 3826,
+          "small": 17,
+          "medium": 0,
+          "total": 3843
+        },
+        "IMPHAL EAST": {
+          "lg_dt_code": 255,
+          "micro": 23976,
+          "small": 84,
+          "medium": 1,
+          "total": 24061
+        },
+        "JIRIBAM": {
+          "lg_dt_code": 713,
+          "micro": 354,
+          "small": 1,
+          "medium": 0,
+          "total": 355
+        },
+        "KAMJONG": {
+          "lg_dt_code": 717,
+          "micro": 402,
+          "small": 0,
+          "medium": 0,
+          "total": 402
+        },
+        "NONEY": {
+          "lg_dt_code": 714,
+          "micro": 394,
+          "small": 2,
+          "medium": 0,
+          "total": 396
+        },
+        "TENGNOUPAL": {
+          "lg_dt_code": 716,
+          "micro": 976,
+          "small": 0,
+          "medium": 0,
+          "total": 976
+        },
+        "KANGPOKPI": {
+          "lg_dt_code": 712,
+          "micro": 1871,
+          "small": 1,
+          "medium": 0,
+          "total": 1872
+        },
+        "TAMENGLONG": {
+          "lg_dt_code": 258,
+          "micro": 959,
+          "small": 6,
+          "medium": 1,
+          "total": 966
+        }
+      }
+    },
+    "TRIPURA": {
+      "state_id": 16,
+      "micro": 83074,
+      "small": 666,
+      "medium": 44,
+      "total": 83784,
+      "districts": {
+        "NORTH TRIPURA": {
+          "lg_dt_code": 270,
+          "micro": 10507,
+          "small": 50,
+          "medium": 1,
+          "total": 10558
+        },
+        "SOUTH TRIPURA": {
+          "lg_dt_code": 271,
+          "micro": 8576,
+          "small": 51,
+          "medium": 4,
+          "total": 8631
+        },
+        "WEST TRIPURA": {
+          "lg_dt_code": 272,
+          "micro": 25897,
+          "small": 378,
+          "medium": 30,
+          "total": 26305
+        },
+        "GOMATI": {
+          "lg_dt_code": 654,
+          "micro": 9564,
+          "small": 53,
+          "medium": 2,
+          "total": 9619
+        },
+        "SEPAHIJALA": {
+          "lg_dt_code": 653,
+          "micro": 8767,
+          "small": 61,
+          "medium": 4,
+          "total": 8832
+        },
+        "DHALAI": {
+          "lg_dt_code": 269,
+          "micro": 6130,
+          "small": 20,
+          "medium": 2,
+          "total": 6152
+        },
+        "KHOWAI": {
+          "lg_dt_code": 652,
+          "micro": 6677,
+          "small": 19,
+          "medium": 1,
+          "total": 6697
+        },
+        "UNAKOTI": {
+          "lg_dt_code": 655,
+          "micro": 6956,
+          "small": 34,
+          "medium": 0,
+          "total": 6990
+        }
+      }
+    },
+    "GOA": {
+      "state_id": 30,
+      "micro": 69183,
+      "small": 1077,
+      "medium": 77,
+      "total": 70337,
+      "districts": {
+        "SOUTH GOA": {
+          "lg_dt_code": 552,
+          "micro": 27382,
+          "small": 452,
+          "medium": 26,
+          "total": 27860
+        },
+        "NORTH GOA": {
+          "lg_dt_code": 551,
+          "micro": 41801,
+          "small": 625,
+          "medium": 51,
+          "total": 42477
+        }
+      }
+    },
+    "CHANDIGARH": {
+      "state_id": 4,
+      "micro": 50187,
+      "small": 1230,
+      "medium": 116,
+      "total": 51533,
+      "districts": {
+        "CHANDIGARH": {
+          "lg_dt_code": 44,
+          "micro": 50187,
+          "small": 1230,
+          "medium": 116,
+          "total": 51533
+        }
+      }
+    },
+    "PUDUCHERRY": {
+      "state_id": 34,
+      "micro": 49850,
+      "small": 651,
+      "medium": 62,
+      "total": 50563,
+      "districts": {
+        "YANAM": {
+          "lg_dt_code": 601,
+          "micro": 783,
+          "small": 23,
+          "medium": 4,
+          "total": 810
+        },
+        "KARAIKAL": {
+          "lg_dt_code": 598,
+          "micro": 7979,
+          "small": 81,
+          "medium": 4,
+          "total": 8064
+        },
+        "MAHE": {
+          "lg_dt_code": 599,
+          "micro": 723,
+          "small": 27,
+          "medium": 3,
+          "total": 753
+        },
+        "PONDICHERRY": {
+          "lg_dt_code": 600,
+          "micro": 40365,
+          "small": 520,
+          "medium": 51,
+          "total": 40936
+        }
+      }
+    },
+    "MEGHALAYA": {
+      "state_id": 17,
+      "micro": 34502,
+      "small": 372,
+      "medium": 33,
+      "total": 34907,
+      "districts": {
+        "WEST KHASI HILLS": {
+          "lg_dt_code": 279,
+          "micro": 1567,
+          "small": 7,
+          "medium": 0,
+          "total": 1574
+        },
+        "EAST GARO HILLS": {
+          "lg_dt_code": 273,
+          "micro": 1776,
+          "small": 6,
+          "medium": 1,
+          "total": 1783
+        },
+        "EAST KHASI HILLS": {
+          "lg_dt_code": 274,
+          "micro": 11218,
+          "small": 194,
+          "medium": 15,
+          "total": 11427
+        },
+        "SOUTH GARO HILLS": {
+          "lg_dt_code": 277,
+          "micro": 1191,
+          "small": 7,
+          "medium": 0,
+          "total": 1198
+        },
+        "EAST JAINTIA HILLS": {
+          "lg_dt_code": 657,
+          "micro": 2080,
+          "small": 32,
+          "medium": 2,
+          "total": 2114
+        },
+        "RI BHOI": {
+          "lg_dt_code": 276,
+          "micro": 3026,
+          "small": 59,
+          "medium": 13,
+          "total": 3098
+        },
+        "SOUTH WEST  GARO HILLS": {
+          "lg_dt_code": 663,
+          "micro": 1519,
+          "small": 4,
+          "medium": 0,
+          "total": 1523
+        },
+        "WEST JAINTIA HILLS": {
+          "lg_dt_code": 275,
+          "micro": 3198,
+          "small": 11,
+          "medium": 0,
+          "total": 3209
+        },
+        "EASTERN WEST KHASI HILLS": {
+          "lg_dt_code": 740,
+          "micro": 619,
+          "small": 1,
+          "medium": 0,
+          "total": 620
+        },
+        "NORTH GARO HILLS": {
+          "lg_dt_code": 656,
+          "micro": 1396,
+          "small": 2,
+          "medium": 1,
+          "total": 1399
+        },
+        "SOUTH WEST KHASI HILLS": {
+          "lg_dt_code": 658,
+          "micro": 832,
+          "small": 1,
+          "medium": 0,
+          "total": 833
+        },
+        "WEST GARO HILLS": {
+          "lg_dt_code": 278,
+          "micro": 6080,
+          "small": 48,
+          "medium": 1,
+          "total": 6129
+        }
+      }
+    },
+    "NAGALAND": {
+      "state_id": 13,
+      "micro": 33694,
+      "small": 169,
+      "medium": 15,
+      "total": 33878,
+      "districts": {
+        "DIMAPUR": {
+          "lg_dt_code": 244,
+          "micro": 10204,
+          "small": 114,
+          "medium": 13,
+          "total": 10331
+        },
+        "KOHIMA": {
+          "lg_dt_code": 245,
+          "micro": 5306,
+          "small": 28,
+          "medium": 1,
+          "total": 5335
+        },
+        "PEREN": {
+          "lg_dt_code": 613,
+          "micro": 1125,
+          "small": 0,
+          "medium": 0,
+          "total": 1125
+        },
+        "Noklak": {
+          "lg_dt_code": 736,
+          "micro": 355,
+          "small": 0,
+          "medium": 0,
+          "total": 355
+        },
+        "TUENSANG": {
+          "lg_dt_code": 249,
+          "micro": 1408,
+          "small": 0,
+          "medium": 0,
+          "total": 1408
+        },
+        "LONGLENG": {
+          "lg_dt_code": 615,
+          "micro": 864,
+          "small": 0,
+          "medium": 0,
+          "total": 864
+        },
+        "MOKOKCHUNG": {
+          "lg_dt_code": 246,
+          "micro": 2370,
+          "small": 8,
+          "medium": 1,
+          "total": 2379
+        },
+        "PHEK": {
+          "lg_dt_code": 248,
+          "micro": 1833,
+          "small": 1,
+          "medium": 0,
+          "total": 1834
+        },
+        "Shamator": {
+          "lg_dt_code": 765,
+          "micro": 469,
+          "small": 0,
+          "medium": 0,
+          "total": 469
+        },
+        "Chumoukedima": {
+          "lg_dt_code": 758,
+          "micro": 2074,
+          "small": 4,
+          "medium": 0,
+          "total": 2078
+        },
+        "KIPHRIE": {
+          "lg_dt_code": 614,
+          "micro": 935,
+          "small": 1,
+          "medium": 0,
+          "total": 936
+        },
+        "MON": {
+          "lg_dt_code": 247,
+          "micro": 2296,
+          "small": 4,
+          "medium": 0,
+          "total": 2300
+        },
+        "Niuland": {
+          "lg_dt_code": 764,
+          "micro": 522,
+          "small": 0,
+          "medium": 0,
+          "total": 522
+        },
+        "Tseminyu": {
+          "lg_dt_code": 757,
+          "micro": 405,
+          "small": 0,
+          "medium": 0,
+          "total": 405
+        },
+        "WOKHA": {
+          "lg_dt_code": 250,
+          "micro": 1859,
+          "small": 6,
+          "medium": 0,
+          "total": 1865
+        },
+        "ZUNHEBOTO": {
+          "lg_dt_code": 251,
+          "micro": 1669,
+          "small": 3,
+          "medium": 0,
+          "total": 1672
+        }
+      }
+    },
+    "MIZORAM": {
+      "state_id": 15,
+      "micro": 29548,
+      "small": 206,
+      "medium": 6,
+      "total": 29760,
+      "districts": {
+        "AIZAWL": {
+          "lg_dt_code": 261,
+          "micro": 16031,
+          "small": 150,
+          "medium": 4,
+          "total": 16185
+        },
+        "SERCHHIP": {
+          "lg_dt_code": 268,
+          "micro": 1882,
+          "small": 5,
+          "medium": 1,
+          "total": 1888
+        },
+        "CHAMPHAI": {
+          "lg_dt_code": 262,
+          "micro": 2205,
+          "small": 13,
+          "medium": 0,
+          "total": 2218
+        },
+        "LUNGLEI": {
+          "lg_dt_code": 265,
+          "micro": 2883,
+          "small": 13,
+          "medium": 1,
+          "total": 2897
+        },
+        "MAMIT": {
+          "lg_dt_code": 266,
+          "micro": 990,
+          "small": 2,
+          "medium": 0,
+          "total": 992
+        },
+        "Hnahthial": {
+          "lg_dt_code": 726,
+          "micro": 380,
+          "small": 0,
+          "medium": 0,
+          "total": 380
+        },
+        "Khawzawl": {
+          "lg_dt_code": 728,
+          "micro": 433,
+          "small": 2,
+          "medium": 0,
+          "total": 435
+        },
+        "KOLASIB": {
+          "lg_dt_code": 263,
+          "micro": 2572,
+          "small": 16,
+          "medium": 0,
+          "total": 2588
+        },
+        "LAWNGTLAI": {
+          "lg_dt_code": 264,
+          "micro": 1012,
+          "small": 2,
+          "medium": 0,
+          "total": 1014
+        },
+        "Saitual": {
+          "lg_dt_code": 727,
+          "micro": 696,
+          "small": 0,
+          "medium": 0,
+          "total": 696
+        },
+        "SAIHA": {
+          "lg_dt_code": 267,
+          "micro": 464,
+          "small": 3,
+          "medium": 0,
+          "total": 467
+        }
+      }
+    },
+    "THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU": {
+      "state_id": 38,
+      "micro": 22739,
+      "small": 895,
+      "medium": 128,
+      "total": 23762,
+      "districts": {
+        "DAMAN": {
+          "lg_dt_code": 463,
+          "micro": 6826,
+          "small": 361,
+          "medium": 50,
+          "total": 7237
+        },
+        "DADRA AND NAGAR HAVELI": {
+          "lg_dt_code": 465,
+          "micro": 15086,
+          "small": 514,
+          "medium": 78,
+          "total": 15678
+        },
+        "DIU": {
+          "lg_dt_code": 464,
+          "micro": 827,
+          "small": 20,
+          "medium": 0,
+          "total": 847
+        }
+      }
+    },
+    "ARUNACHAL PRADESH": {
+      "state_id": 12,
+      "micro": 19563,
+      "small": 332,
+      "medium": 19,
+      "total": 19914,
+      "districts": {
+        "Bichom": {
+          "lg_dt_code": 787,
+          "micro": 1,
+          "small": 0,
+          "medium": 0,
+          "total": 1
+        },
+        "CHANGLANG": {
+          "lg_dt_code": 229,
+          "micro": 1196,
+          "small": 14,
+          "medium": 0,
+          "total": 1210
+        },
+        "EAST KAMENG": {
+          "lg_dt_code": 231,
+          "micro": 489,
+          "small": 5,
+          "medium": 0,
+          "total": 494
+        },
+        "EAST SIANG": {
+          "lg_dt_code": 232,
+          "micro": 1164,
+          "small": 23,
+          "medium": 0,
+          "total": 1187
+        },
+        "Keyi Panyor": {
+          "lg_dt_code": 786,
+          "micro": 7,
+          "small": 0,
+          "medium": 0,
+          "total": 7
+        },
+        "LOWER SUBANSIRI": {
+          "lg_dt_code": 236,
+          "micro": 1214,
+          "small": 10,
+          "medium": 1,
+          "total": 1225
+        },
+        "PAKKE KESSANG": {
+          "lg_dt_code": 723,
+          "micro": 97,
+          "small": 0,
+          "medium": 0,
+          "total": 97
+        },
+        "TIRAP": {
+          "lg_dt_code": 239,
+          "micro": 273,
+          "small": 6,
+          "medium": 0,
+          "total": 279
+        },
+        "WEST SIANG": {
+          "lg_dt_code": 243,
+          "micro": 745,
+          "small": 18,
+          "medium": 0,
+          "total": 763
+        },
+        "KRA DAADI": {
+          "lg_dt_code": 677,
+          "micro": 244,
+          "small": 2,
+          "medium": 0,
+          "total": 246
+        },
+        "LEPARADA": {
+          "lg_dt_code": 724,
+          "micro": 283,
+          "small": 2,
+          "medium": 0,
+          "total": 285
+        },
+        "LONGDING": {
+          "lg_dt_code": 666,
+          "micro": 231,
+          "small": 4,
+          "medium": 0,
+          "total": 235
+        },
+        "SIANG": {
+          "lg_dt_code": 679,
+          "micro": 197,
+          "small": 0,
+          "medium": 1,
+          "total": 198
+        },
+        "DIBANG VALLEY": {
+          "lg_dt_code": 230,
+          "micro": 124,
+          "small": 4,
+          "medium": 0,
+          "total": 128
+        },
+        "KURUNG KUMEY": {
+          "lg_dt_code": 233,
+          "micro": 233,
+          "small": 3,
+          "medium": 0,
+          "total": 236
+        },
+        "LOHIT": {
+          "lg_dt_code": 234,
+          "micro": 802,
+          "small": 10,
+          "medium": 1,
+          "total": 813
+        },
+        "NAMSAI": {
+          "lg_dt_code": 678,
+          "micro": 1465,
+          "small": 10,
+          "medium": 1,
+          "total": 1476
+        },
+        "PAPUM PARE": {
+          "lg_dt_code": 237,
+          "micro": 6439,
+          "small": 164,
+          "medium": 15,
+          "total": 6618
+        },
+        "UPPER SUBANSIRI": {
+          "lg_dt_code": 241,
+          "micro": 550,
+          "small": 4,
+          "medium": 0,
+          "total": 554
+        },
+        "ANJAW": {
+          "lg_dt_code": 628,
+          "micro": 153,
+          "small": 1,
+          "medium": 0,
+          "total": 154
+        },
+        "KAMLE": {
+          "lg_dt_code": 718,
+          "micro": 200,
+          "small": 2,
+          "medium": 0,
+          "total": 202
+        },
+        "LOWER DIBANG VALLEY": {
+          "lg_dt_code": 235,
+          "micro": 865,
+          "small": 12,
+          "medium": 0,
+          "total": 877
+        },
+        "LOWER SIANG": {
+          "lg_dt_code": 719,
+          "micro": 291,
+          "small": 7,
+          "medium": 0,
+          "total": 298
+        },
+        "SHI YOMI": {
+          "lg_dt_code": 725,
+          "micro": 83,
+          "small": 0,
+          "medium": 0,
+          "total": 83
+        },
+        "TAWANG": {
+          "lg_dt_code": 238,
+          "micro": 609,
+          "small": 13,
+          "medium": 0,
+          "total": 622
+        },
+        "UPPER SIANG": {
+          "lg_dt_code": 240,
+          "micro": 200,
+          "small": 3,
+          "medium": 0,
+          "total": 203
+        },
+        "WEST KAMENG": {
+          "lg_dt_code": 242,
+          "micro": 1408,
+          "small": 15,
+          "medium": 0,
+          "total": 1423
+        }
+      }
+    },
+    "ANDAMAN AND NICOBAR ISLANDS": {
+      "state_id": 35,
+      "micro": 15217,
+      "small": 154,
+      "medium": 4,
+      "total": 15375,
+      "districts": {
+        "SOUTH ANDAMANS": {
+          "lg_dt_code": 602,
+          "micro": 12399,
+          "small": 148,
+          "medium": 4,
+          "total": 12551
+        },
+        "NORTH AND MIDDLE ANDAMAN": {
+          "lg_dt_code": 632,
+          "micro": 2375,
+          "small": 5,
+          "medium": 0,
+          "total": 2380
+        },
+        "NIKOBARS": {
+          "lg_dt_code": 603,
+          "micro": 443,
+          "small": 1,
+          "medium": 0,
+          "total": 444
+        }
+      }
+    },
+    "SIKKIM": {
+      "state_id": 11,
+      "micro": 14902,
+      "small": 152,
+      "medium": 12,
+      "total": 15066,
+      "districts": {
+        "Pakyong": {
+          "lg_dt_code": 741,
+          "micro": 1367,
+          "small": 6,
+          "medium": 0,
+          "total": 1373
+        },
+        "Gangtok": {
+          "lg_dt_code": 225,
+          "micro": 7219,
+          "small": 109,
+          "medium": 10,
+          "total": 7338
+        },
+        "Gyalshing": {
+          "lg_dt_code": 228,
+          "micro": 1564,
+          "small": 6,
+          "medium": 0,
+          "total": 1570
+        },
+        "Mangan": {
+          "lg_dt_code": 226,
+          "micro": 819,
+          "small": 5,
+          "medium": 0,
+          "total": 824
+        },
+        "Namchi": {
+          "lg_dt_code": 227,
+          "micro": 3199,
+          "small": 25,
+          "medium": 2,
+          "total": 3226
+        },
+        "Soreng": {
+          "lg_dt_code": 742,
+          "micro": 734,
+          "small": 1,
+          "medium": 0,
+          "total": 735
+        }
+      }
+    },
+    "LADAKH": {
+      "state_id": 37,
+      "micro": 12546,
+      "small": 110,
+      "medium": 2,
+      "total": 12658,
+      "districts": {
+        "KARGIL": {
+          "lg_dt_code": 6,
+          "micro": 4689,
+          "small": 24,
+          "medium": 0,
+          "total": 4713
+        },
+        "LEH LADAKH": {
+          "lg_dt_code": 9,
+          "micro": 7857,
+          "small": 86,
+          "medium": 2,
+          "total": 7945
+        }
+      }
+    },
+    "LAKSHADWEEP": {
+      "state_id": 31,
+      "micro": 1234,
+      "small": 0,
+      "medium": 0,
+      "total": 1234,
+      "districts": {
+        "LAKSHADWEEP DISTRICT": {
+          "lg_dt_code": 553,
+          "micro": 1234,
+          "small": 0,
+          "medium": 0,
+          "total": 1234
+        }
+      }
+    }
+  }
+}
